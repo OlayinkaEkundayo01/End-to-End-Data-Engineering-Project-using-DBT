@@ -1,0 +1,30 @@
+[0m09:11:41.525598 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7afbc14163d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7afbbe5ec190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7afbbea32d50>]}
+
+
+============================== 09:11:41.537306 | 514391bb-515f-4163-bbe0-0e5745791351 ==============================
+[0m09:11:41.537306 [info ] [MainThread]: Running with dbt=1.11.6
+[0m09:11:41.539965 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt init', 'version_check': 'True', 'use_colors': 'True', 'introspect': 'True', 'profiles_dir': '/root/.dbt', 'use_experimental_parser': 'False', 'send_anonymous_usage_stats': 'True', 'no_print': 'None', 'empty': 'None', 'warn_error': 'None', 'fail_fast': 'False', 'log_format': 'default', 'indirect_selection': 'eager', 'printer_width': '80', 'quiet': 'False', 'write_json': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'log_cache_events': 'False', 'target_path': 'None', 'cache_selected_only': 'False', 'partial_parse': 'True', 'debug': 'False'}
+[0m09:13:08.063035 [debug] [MainThread]: Starter project path: /usr/local/lib/python3.11/site-packages/dbt/include/starter_project
+[0m09:13:08.506572 [info ] [MainThread]: 
+Your new dbt project "dbt_ecomm" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m09:13:08.512019 [info ] [MainThread]: Setting up your profile.
+[0m09:17:46.702862 [info ] [MainThread]: Profile dbt_ecomm written to /root/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m09:17:46.707847 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 370.05643, "process_in_blocks": "14184", "process_kernel_time": 1.117709, "process_mem_max_rss": "106212", "process_out_blocks": "1976", "process_user_time": 3.558916}
+[0m09:17:46.711049 [debug] [MainThread]: Command `dbt init` succeeded at 09:17:46.710594 after 370.06 seconds
+[0m09:17:46.713373 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7afbbe5e44d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7afbbe58ded0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7afbbe57ea10>]}
+[0m09:17:46.715520 [debug] [MainThread]: Flushing usage events
+[0m09:17:48.308928 [debug] [MainThread]: An error was encountered while trying to flush usage events

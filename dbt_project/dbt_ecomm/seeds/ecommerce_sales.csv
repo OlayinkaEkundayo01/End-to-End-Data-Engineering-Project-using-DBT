@@ -1,0 +1,1001 @@
+transaction_id,order_date,customer_id,customer_name,country,product_id,product_category,quantity,price,payment_method,order_status
+T1,2026-07-31,C121,Kylie Rojas,US,P68,Beauty & Personal Care,1,156.18,Google Pay,Returned
+T2,2025-12-29,C194,Carol Munoz,CA,P3,Beauty & Personal Care,1,432.34,Credit Card,Returned
+T3,2026-02-02,C268,Jessica Russell,KE,P3,Pet Supplies,5,382.29,Debit Card,Completed
+T4,2025-12-17,C42,Sean Duncan,ZA,P87,Clothing,4,393.98,Google Pay,Cancelled
+T5,2026-04-01,C26,Brenda Mcgee,FR,P106,Beauty & Personal Care,3,214.08,Apple Pay,Returned
+T6,2026-03-08,C93,Laurie Davis,CA,P101,Clothing,4,319.03,Apple Pay,Cancelled
+T7,2025-12-06,C16,Mario Hamilton,CA,P118,Clothing,5,341.21,Google Pay,Cancelled
+T8,2026-10-22,C168,Holly Rodriguez,NG,P80,Sports,1,198.84,Credit Card,Cancelled
+T9,2026-04-01,C114,Charles Murray,UK,P42,Sports,2,378.44,Google Pay,Returned
+T10,2026-08-21,C202,Marc Gonzalez,NG,P14,Electronics,4,315.39,Apple Pay,Returned
+T11,2026-03-26,C140,Stephen Mcclain,NG,P179,Electronics,1,453.34,Debit Card,Returned
+T12,2026-10-05,C145,Joanna Johnson MD,ZA,P105,Sports,4,136.54,Google Pay,Returned
+T13,2026-05-12,C18,Jeffery Bullock,UK,P131,Sports,4,450.97,Apple Pay,Cancelled
+T14,2026-04-07,C88,Lindsey Harrison,UK,P100,Beauty & Personal Care,5,316.17,Credit Card,Cancelled
+T1,2026-07-09,C251,Matthew Howard,US,P175,Clothing,4,42.43,Credit Card,Completed
+T16,2026-04-06,C111,Christopher Thomas,KE,P199,Electronics,2,339.09,Google Pay,Returned
+T17,2026-08-02,C261,Jenny Hanson,CA,P45,Beauty & Personal Care,4,136.48,Debit Card,Completed
+T18,2026-02-25,C142,Nicholas Larsen,FR,P50,Clothing,3,207.7,Google Pay,Returned
+T19,2026-03-10,C29,Stacy Acosta,US,P10,Beauty & Personal Care,1,217.97,Apple Pay,Returned
+T20,2026-04-07,C116,Darrell Cox,UK,P16,Pet Supplies,4,352.15,Debit Card,Cancelled
+T21,2026-06-03,C93,Patrick Kline,US,P26,Beauty & Personal Care,5,24.91,Google Pay,Completed
+T22,2026-09-19,C289,Dana Sullivan,ZA,P82,Beauty & Personal Care,5,162.44,Debit Card,Returned
+T23,2026-08-17,C86,Andrea Sanders,US,P166,Sports,3,-67.56014295389151,Google Pay,Returned
+T24,2026-11-12,C231,Mr. Robert Herrera,ZA,P180,Pet Supplies,5,388.41,Debit Card,Cancelled
+T25,2026-10-12,C272,Joseph Harris,ZA,P89,Sports,5,411.16,Debit Card,Completed
+T26,2026-11-01,C147,Adrian Farrell,FR,P165,Electronics,1,330.03,Debit Card,Returned
+T27,2026-03-28,C172,Sierra Dean,ZA,P118,Clothing,2,471.32,Apple Pay,Returned
+T28,2026-04-23,C150,Jessica Jimenez,NG,P50,Beauty & Personal Care,1,372.96,Google Pay,Cancelled
+T29,2026-03-03,C198,Randall Atkins,CA,P149,Clothing,2,289.86,Credit Card,Completed
+T30,2026-08-19,C264,Katie Hanson,NG,P190,Electronics,1,213.36,Apple Pay,Completed
+T31,2026-03-06,C98,Julia Nicholson,UK,P72,Sports,4,95.3,Debit Card,Cancelled
+T32,2026-06-23,C35,Michael Jimenez,FR,P175,Beauty & Personal Care,1,305.97,Credit Card,Completed
+T33,2026-06-10,C225,Jesse Wright,KE,P117,Clothing,1,117.68,Credit Card,Completed
+T34,2026-09-04,C98,Lauren Wiley,FR,P78,Pet Supplies,2,455.74,Google Pay,Cancelled
+T35,2026-12-23 10:07:12.572575,C60,Micheal Caldwell,NG,P16,Clothing,1,350.33,Google Pay,Cancelled
+T36,2026-07-27,C95,Kristy Warren,KE,P72,Clothing,3,493.66,Credit Card,Cancelled
+T37,2026-10-31,C245,Nicole Olsen,NG,P12,Electronics,4,33.34,Google Pay,Returned
+T38,2026-06-25,C149,Rachel Moreno,ZA,P161,Clothing,5,333.66,Google Pay,Returned
+T39,2025-12-02,C158,Ian Chen,CA,P66,Sports,3,194.37,Credit Card,Cancelled
+T40,2025-12-16,C58,Taylor Carpenter,US,P112,Clothing,3,203.26,Debit Card,Completed
+T41,2026-09-18,C229,Amanda Long,US,P98,Clothing,4,412.45,Debit Card,Completed
+T42,2026-05-07,C121,Jared Kennedy,CA,P14,Electronics,1,445.82,Apple Pay,Completed
+T43,2026-10-16,C123,Victoria Porter,ZA,P137,Sports,4,183.71,Credit Card,Cancelled
+T44,2026-10-13,C280,Cole Hubbard,ZA,P10,Beauty & Personal Care,4,22.46,Credit Card,Returned
+T45,2026-01-16,C145,Patricia Lynch,ZA,P65,Pet Supplies,1,285.22,Credit Card,Cancelled
+T46,2026-01-14,C50,Linda Jackson,KE,P157,Sports,3,337.37,Google Pay,Completed
+T47,2026-05-03,C200,Thomas Jackson,KE,P68,Pet Supplies,3,105.33,Apple Pay,Returned
+T48,2026-08-20,C7,Lisa Dougherty,US,P132,Electronics,5,343.08,Debit Card,Returned
+T49,2026-02-19,C245,Kristen Montgomery,UK,P7,Sports,-2,310.89,Debit Card,Completed
+T50,2026-10-05,C225,Tonya Ramos,KE,P150,Clothing,2,238.89,Apple Pay,Completed
+T51,2026-05-21,C261,Jimmy Arias,CA,P83,Sports,3,472.6,Credit Card,Completed
+T52,2026-10-25,C236,Phyllis Hawkins,UK,P162,Clothing,5,447.23,Debit Card,Cancelled
+T53,2026-01-01,C235,Alexis Roberts,CA,P185,Sports,2,144.66,Google Pay,Cancelled
+T54,2025-12-30,C109,Denise Young,NG,P89,Beauty & Personal Care,1,230.56,Apple Pay,Cancelled
+T55,2026-08-27,C294,Susan Morris,FR,P196,Electronics,5,437.3,Credit Card,Cancelled
+T56,2026-07-18,C157,Evan Charles,NG,P165,Sports,2,257.43,Debit Card,Returned
+T57,2026-05-28,C79,Brandy Bruce,KE,P98,Pet Supplies,4,136.7,Debit Card,Returned
+T58,2026-11-05,C53,Gina Robles,KE,P62,Beauty & Personal Care,5,461.07,Google Pay,Completed
+T59,2026-07-19,C159,Amanda Reid,NG,P51,Sports,5,139.98,Google Pay,Returned
+T60,2026-04-30,C140,Donald Walsh,NG,P183,Clothing,5,109.4,Debit Card,Cancelled
+T61,2026-07-20,C193,Theresa Taylor,UK,P64,Pet Supplies,4,316.09,Debit Card,Completed
+T62,2025-12-11,C138,Dr. Michael Jones,CA,P189,Electronics,4,55.2,Debit Card,Cancelled
+T63,2026-04-16,C159,John Torres,CA,P147,Beauty & Personal Care,1,128.34,Credit Card,Cancelled
+T64,2026-03-11,C109,Charles Duncan,US,P53,Clothing,4,117.85,Google Pay,Completed
+T65,2026-06-29,C89,Paula Bradley,UK,P68,Clothing,2,118.46,Debit Card,Cancelled
+T66,2026-07-29,C16,Annette Costa,ZA,P176,Sports,2,118.01,Apple Pay,Returned
+T67,2026-02-04,C129,Bryan Hall,FR,P158,Pet Supplies,1,191.67,Credit Card,Returned
+T68,2026-08-30,C295,Jared Ibarra,ZA,P81,Sports,2,230.66,Debit Card,Returned
+T69,2026-09-13,C213,Thomas Floyd,FR,P32,Pet Supplies,4,408.47,Debit Card,Cancelled
+T70,2026-10-06,C23,Chad Keith,UK,P61,Clothing,2,434.42,Credit Card,Cancelled
+T71,2026-07-08,C37,Mr. Nicholas Bridges,FR,P164,Pet Supplies,4,349.59,Apple Pay,Returned
+T72,2026-09-21,C54,Dr. Daniel Kelly,UK,P63,Pet Supplies,1,48.11,Google Pay,Completed
+T73,2026-11-06,C9,Faith Taylor,UK,P40,Clothing,2,408.1,Google Pay,Cancelled
+T74,2026-10-15,C37,Candace Sanchez,NG,P147,Sports,3,65.97,Debit Card,Completed
+T75,2025-12-27,C61,Valerie Mills,ZA,P59,Pet Supplies,5,135.79,Credit Card,Cancelled
+T76,2026-07-11,C10,Taylor Hardy,NG,P121,Sports,1,474.09,Credit Card,Returned
+T77,2026-08-16,C184,Peter Anderson,FR,P122,Beauty & Personal Care,-4,173.97,Google Pay,Completed
+T78,2026-03-24,C299,John Wood,CA,P138,Sports,-1,47.61,Google Pay,Cancelled
+T79,2026-09-08,,Jeremy May,KE,P78,Sports,5,230.92,Google Pay,Cancelled
+T80,2026-01-09,C277,Ariana Foley,US,P164,Beauty & Personal Care,2,370.87,Google Pay,Returned
+T81,2026-02-28,C154,Sherri Solis,UK,P3,Electronics,3,34.83,Apple Pay,Returned
+T82,2026-11-19,C21,Timothy Robinson,FR,P59,Beauty & Personal Care,2,470.48,Google Pay,Cancelled
+T83,2026-08-06,C289,Christine Wilson,FR,P140,Pet Supplies,1,144.57,Apple Pay,Cancelled
+T84,2026-03-07,C153,James Santiago,ZA,P110,Clothing,1,74.86,Google Pay,Completed
+T85,2026-01-28,C116,Peter Christian,UK,P159,Pet Supplies,5,26.9,Debit Card,Returned
+T86,2026-08-14,C16,Nicole Williams,UK,P169,Pet Supplies,3,210.11,Debit Card,Completed
+T87,2026-01-26,C282,Heather Brown,ZA,P110,Sports,2,69.22,Debit Card,Cancelled
+T88,2026-11-09,C209,Michelle Garcia,UK,P197,Electronics,3,345.53,Google Pay,Cancelled
+T89,2026-05-16,C298,Lisa Houston,US,P99,Sports,2,81.31,Apple Pay,Cancelled
+T90,2026-10-17,C176,Paula Allen,ZA,P101,Clothing,2,69.15,Debit Card,Returned
+T91,2025-12-04,C123,Christopher Owen MD,NG,P19,Clothing,5,74.81,Credit Card,Completed
+T92,2026-05-09,C294,Robert Scott,US,P132,Beauty & Personal Care,4,326.19,Apple Pay,Returned
+T93,2026-09-08,C129,Brian Bernard,NG,P60,Clothing,5,446.76,Google Pay,Cancelled
+T94,2026-08-24,C234,Vanessa Morales,US,P14,Beauty & Personal Care,1,467.71,Google Pay,Returned
+T95,2026-05-28,C53,Autumn Mcdaniel,FR,P49,Electronics,1,36.44,Credit Card,Completed
+T96,2025-12-15,C246,Antonio Rios,CA,P161,Electronics,1,424.81,Credit Card,Cancelled
+T97,2026-09-13,C30,Ralph Frank,US,P62,Electronics,2,142.93,Google Pay,Completed
+T98,2025-12-21,C268,Stephen Shelton,UK,P100,Beauty & Personal Care,4,246.54,Apple Pay,Returned
+T99,2026-09-08,C153,Jennifer King MD,US,P94,Sports,5,30.68,Google Pay,Returned
+T100,2026-06-18,C134,Janet Rhodes,FR,P90,Pet Supplies,3,360.17,Google Pay,Completed
+T101,2026-03-09,C128,John Bolton,UK,P27,Sports,3,257.39,Credit Card,Returned
+T102,2026-10-19,C137,Heather Johns,ZA,P151,Clothing,5,288.79,Apple Pay,Completed
+T103,2026-09-17,C23,Jeff Madden,NG,P84,Electronics,4,62.95,Debit Card,Cancelled
+T104,2026-04-12,C32,Amber Sanchez,UK,P178,Electronics,3,292.47,Apple Pay,Returned
+T105,2026-03-04,C108,Angel Rodriguez,XYZ,P27,Beauty & Personal Care,4,169.73,Credit Card,Cancelled
+T106,2026-09-17,C176,Janice Bray,CA,P156,Beauty & Personal Care,1,-28.40477302800356,Google Pay,Cancelled
+T107,2026-09-07,C186,Patrick Gonzalez,NG,P117,Electronics,3,-68.6840929575071,Credit Card,Completed
+T108,2026-03-18,C204,Amy Anthony,CA,P71,Clothing,-2,148.44,Google Pay,Cancelled
+T109,2026-01-09,C161,Barbara Colon,US,P47,Electronics,3,412.95,Apple Pay,Cancelled
+T110,2026-04-08,C7,Richard Jackson,KE,P64,Sports,4,108.78,Credit Card,Completed
+T111,2026-11-20,C40,Bryan Terry,NG,P164,Electronics,4,355.86,Debit Card,Returned
+T112,2026-10-08,C191,Bridget Burns,FR,P29,Electronics,2,499.67,Credit Card,Cancelled
+T113,2026-04-06,C18,Donna Weber,KE,P175,Sports,1,334.03,Credit Card,Cancelled
+T114,2026-03-25,C290,Ashley Taylor MD,NG,P49,Beauty & Personal Care,2,157.67,Google Pay,Cancelled
+T115,2026-08-17,C1,Danny Hicks,CA,P51,Beauty & Personal Care,4,84.27,Credit Card,Completed
+T116,2026-01-31,C78,Kelly Smith,FR,P121,Electronics,1,54.51,Google Pay,Returned
+T117,2026-05-03,C173,Dylan Williams,XYZ,P102,Sports,5,210.31,Apple Pay,Cancelled
+T118,2026-09-10,C101,Michael Daniels,FR,P71,Beauty & Personal Care,4,213.3,Credit Card,Cancelled
+T119,2026-08-05,C273,Michelle Stewart,FR,P114,Sports,1,295.22,Google Pay,Returned
+T120,2026-04-19,C166,Charlene Cochran,UK,P157,Pet Supplies,3,238.44,Credit Card,Cancelled
+T121,2026-05-23,C300,Gerald Lamb,XYZ,P198,Beauty & Personal Care,5,379.01,Credit Card,Cancelled
+T122,2026-03-10,C293,Jon Bell,ZA,P26,Clothing,2,109.24,Google Pay,Cancelled
+T123,2026-01-24,C204,Nicholas Mckinney,CA,P95,Sports,2,343.17,Credit Card,Completed
+T124,2026-09-01,C251,Holly Gordon,ZA,P160,Beauty & Personal Care,1,95.96,Google Pay,Returned
+T125,2025-12-11,C5,Jessica Murphy,US,P189,Sports,5,361.11,Apple Pay,Returned
+T126,2026-02-14,C78,Kayla Gonzalez,NG,P97,Electronics,5,202.41,Google Pay,Cancelled
+T127,2026-12-23 10:07:12.572522,C259,Brian Wang,US,P119,Pet Supplies,5,30.48,Debit Card,Cancelled
+T128,2026-07-31,C74,Stephen Hammond,FR,P89,Sports,5,470.61,Debit Card,Completed
+T129,2026-03-02,C272,Daniel Gonzalez,US,P33,Sports,4,324.49,Debit Card,Returned
+T130,2026-03-10,C226,Randy Phillips,FR,P118,Beauty & Personal Care,2,39.48,Google Pay,Returned
+T131,2026-09-03,C16,Amy Lane,NG,P141,Sports,5,70.37,Apple Pay,Returned
+T132,2026-06-05,C30,Jeffrey Wilkerson,UK,P196,Beauty & Personal Care,4,358.01,Apple Pay,Completed
+T133,2026-02-04,C42,Aaron Harris,UK,P139,Beauty & Personal Care,5,472.92,Credit Card,Completed
+T134,2026-09-06,C43,Allison Warren,CA,P187,Clothing,3,49.32,Google Pay,Cancelled
+T135,2026-04-04,C43,Shane Martin,CA,P71,Electronics,3,206.95,Credit Card,Completed
+T136,2026-11-17,C80,Edward Ferguson,ZA,P44,Sports,2,498.7,Credit Card,Completed
+T137,2026-02-25,C45,Michael Caldwell,UK,P139,Clothing,5,43.01,Apple Pay,Returned
+T138,2026-06-03,C124,Francis Cruz,ZA,P114,Electronics,5,100.57,Credit Card,Cancelled
+T139,2026-04-25,C27,John Oliver,FR,P5,Beauty & Personal Care,5,405.08,Google Pay,Completed
+T140,2026-05-03,C202,Chris Ward,FR,P10,Clothing,5,440.98,Credit Card,Returned
+T141,2026-08-31,C220,Diamond Bush,FR,P46,Sports,5,330.85,Debit Card,Cancelled
+T142,2026-05-24,C172,Miguel Robinson,US,P161,Clothing,1,165.82,Apple Pay,Returned
+T143,2025-12-26,C152,Melissa Gallagher,US,P126,Sports,5,377.81,Google Pay,Returned
+T144,2026-08-10,C225,Alexandra Mcdaniel,XYZ,P72,Electronics,3,27.11,Credit Card,Returned
+T145,2026-02-06,C31,Kelly Gibson,NG,P40,Beauty & Personal Care,1,24.72,Google Pay,Returned
+T146,2025-12-13,C290,Nicole Stephens MD,KE,P24,Pet Supplies,3,241.84,Apple Pay,Completed
+T147,2026-02-15,C139,Rebecca Guerrero,US,P31,Pet Supplies,5,310.37,Apple Pay,Cancelled
+T148,2026-12-23 10:07:12.560440,C66,Miguel Hartman,NG,P31,Electronics,2,219.22,Google Pay,Completed
+T149,2025-12-08,C186,Gwendolyn Mccullough,ZA,P200,Electronics,5,386.59,Debit Card,Cancelled
+T150,2026-09-17,C267,Kimberly Larson,ZA,P192,Beauty & Personal Care,3,35.63,Google Pay,Completed
+T151,2026-02-07,C49,Dana Potter,KE,P98,Sports,1,80.69,Debit Card,Cancelled
+T152,2026-07-26,C48,Brent Murphy,CA,P101,Beauty & Personal Care,2,222.94,Apple Pay,Completed
+T153,2026-06-30,C185,Veronica Dunn,NG,P89,Sports,1,187.43,Apple Pay,Cancelled
+T154,2025-11-25,C279,Sharon Myers,NG,P3,Pet Supplies,5,210.51,Google Pay,Completed
+T155,2026-06-20,C247,Tiffany Garcia,FR,P139,Electronics,5,465.62,Apple Pay,Completed
+T156,2025-12-08,C254,Krystal Johnson,FR,P157,Beauty & Personal Care,3,75.72,Debit Card,Returned
+T157,2026-03-06,C45,Julie Mcintyre,UK,P144,Electronics,3,459.82,Apple Pay,Completed
+T158,2026-03-26,C51,Joseph Martinez,NG,P152,Sports,2,189.46,Apple Pay,Completed
+T159,2026-04-25,C259,Logan Chambers,FR,P11,Clothing,5,151.58,Apple Pay,Returned
+T160,2026-10-25,C172,Randall Sanders,CA,P42,Sports,1,433.04,Debit Card,Cancelled
+T161,2026-05-31,C103,Morgan Williams,UK,P72,Beauty & Personal Care,4,380.32,Apple Pay,Completed
+T162,2026-07-25,C149,Benjamin Harrison,UK,P64,Pet Supplies,1,270.32,Google Pay,Cancelled
+T163,2026-05-05,C111,Mary Wolf,UK,P84,Beauty & Personal Care,3,428.03,Google Pay,Completed
+T164,2026-09-04,C66,James Tran,FR,P178,Beauty & Personal Care,1,330.92,Apple Pay,Cancelled
+T165,2026-06-02,C295,Timothy Wolfe,CA,P76,Beauty & Personal Care,3,237.06,Google Pay,Returned
+T166,2026-04-24,C51,David Medina,FR,P77,Beauty & Personal Care,3,233.27,Apple Pay,Completed
+T167,2026-10-14,C148,Jeffrey Reeves,FR,P73,Beauty & Personal Care,3,151.19,Debit Card,Completed
+T168,2026-03-23,C6,Jennifer Miller,CA,P24,Clothing,1,174.14,Google Pay,Cancelled
+T169,2026-05-15,C107,Sarah Thompson,UK,P113,Pet Supplies,1,-89.79120681275698,Credit Card,Cancelled
+T170,2026-01-28,C13,Elijah Ellison,CA,P184,Electronics,3,187.21,Debit Card,Cancelled
+T171,2026-03-29,C55,Elizabeth Taylor,US,P26,Clothing,4,317.39,Debit Card,Cancelled
+T172,2026-05-25,C231,Andrew Smith,KE,P125,Electronics,3,319.22,Apple Pay,Cancelled
+T173,2026-10-09,C81,Patrick Hall,UK,P38,Electronics,4,355.48,Apple Pay,Returned
+T174,2026-05-27,,Leah Thomas,NG,P4,Pet Supplies,4,19.98,Google Pay,Returned
+T175,2026-06-26,C270,Anna Anderson,US,P52,Pet Supplies,2,315.84,Apple Pay,Cancelled
+T176,2026-11-15,C188,Kristie Houston,FR,P3,Pet Supplies,5,110.22,Apple Pay,Completed
+T177,2026-11-08,C230,Ryan Foster,KE,P91,Pet Supplies,2,28.54,Debit Card,Cancelled
+T178,2026-09-18,C20,Nicole White,NG,P97,Electronics,5,183.66,Debit Card,Cancelled
+T1,2026-07-15,C109,Yolanda Anderson,CA,P44,Pet Supplies,2,11.82,Google Pay,Completed
+T180,2026-04-11,C17,Danielle Chen,CA,P114,Clothing,4,489.59,Apple Pay,Completed
+T181,2025-11-30,C168,Kimberly Martinez,KE,P147,Electronics,3,126.6,Google Pay,Cancelled
+T182,2026-06-28,C34,Christopher Lewis,ZA,P11,Beauty & Personal Care,4,72.39,Credit Card,Completed
+T183,2026-05-03,C218,Amanda Olson,FR,P165,Electronics,4,263.64,Debit Card,Completed
+T184,2026-07-12,C211,Sara Jones,KE,P156,Electronics,4,313.39,Apple Pay,Cancelled
+T185,2026-06-30,C155,Bradley Weaver,NG,P183,Pet Supplies,5,12.0,Debit Card,Completed
+T186,2026-07-31,C234,Ms. Michelle Young PhD,KE,P127,Sports,3,352.37,Apple Pay,Returned
+T187,2026-04-29,C52,Lisa Hamilton,UK,P183,Clothing,2,273.22,Apple Pay,Cancelled
+T188,2026-06-08,C252,Katherine Winters,ZA,P15,Clothing,4,24.05,Debit Card,Returned
+T189,2026-10-18,C199,Marcus Griffin,KE,P175,Clothing,2,451.89,Debit Card,Returned
+T190,2026-09-30,C210,Danny Williams,CA,P92,Sports,4,254.38,Credit Card,Completed
+T191,2026-09-16,C62,Katrina Gutierrez,NG,P106,Beauty & Personal Care,1,251.74,Apple Pay,Completed
+T192,2026-02-17,C184,Travis Jones,UK,P6,Beauty & Personal Care,1,161.68,Debit Card,Completed
+T193,2025-11-25,C289,Brandon Brown,ZA,P179,Beauty & Personal Care,1,306.19,Google Pay,Cancelled
+T194,2026-08-20,C286,Kayla Rosales,UK,P129,Beauty & Personal Care,4,165.3,Apple Pay,Returned
+T195,2026-07-26,C198,Kevin Johnson,NG,P175,Electronics,2,111.39,Apple Pay,Cancelled
+T196,2026-04-11,C20,Jordan Williams,US,P58,Pet Supplies,1,406.15,Credit Card,Returned
+T197,2026-06-14,C218,Brian Vazquez,US,P66,Electronics,4,380.9,Google Pay,Returned
+T198,2026-06-10,C19,Meghan Campbell,CA,P70,Pet Supplies,4,215.8,Debit Card,Completed
+T199,2026-09-04,C120,Justin Houston,ZA,P78,Electronics,3,456.19,Debit Card,Completed
+T200,2026-06-25,C58,Richard Jackson,CA,P175,Beauty & Personal Care,4,141.84,Credit Card,Cancelled
+T201,2026-05-18,C213,Sandra Park,US,P6,Electronics,2,258.61,Debit Card,Cancelled
+T202,2025-11-29,C125,Michaela Norris,UK,P190,Beauty & Personal Care,3,79.93,Google Pay,Completed
+T203,2026-08-25,C246,Mark Fritz,CA,P102,Clothing,5,186.03,Apple Pay,Returned
+T204,2026-01-03,C242,Erica Blackwell,FR,P65,Beauty & Personal Care,2,179.56,Google Pay,Returned
+T205,2026-09-05,C258,Reginald Turner,KE,P119,Clothing,4,499.5,Credit Card,Completed
+T206,2026-04-21,C278,Angelica Burgess,NG,P89,Sports,5,141.95,Google Pay,Returned
+T207,2026-08-28,C88,Denise Wallace,CA,P183,Clothing,4,455.87,Google Pay,Completed
+T208,2026-03-23,C114,Cynthia Smith,FR,P187,Sports,5,88.88,Google Pay,Completed
+T209,2026-11-11,C190,Alejandro Cummings,US,P13,Electronics,1,344.48,Credit Card,Returned
+T210,2026-01-27,C76,Pamela Reid,CA,P77,Electronics,1,403.13,Apple Pay,Completed
+T211,2026-01-13,C34,Kimberly Cooper,UK,P141,Clothing,4,423.65,Apple Pay,Completed
+T212,2026-08-26,C12,Steven Phillips,ZA,P158,Electronics,2,68.21,Google Pay,Completed
+T213,2026-08-02,C129,Catherine Chavez,ZA,P163,Clothing,1,274.25,Debit Card,Returned
+T214,2026-07-12,C168,Albert Mckay,NG,P32,Electronics,-3,257.02,Credit Card,Returned
+T215,2025-12-09,C159,Dalton Moore,US,P110,Sports,3,177.12,Debit Card,Cancelled
+T216,2026-08-14,C77,Heather Hunt,US,P65,Pet Supplies,3,157.89,Credit Card,Returned
+T217,2026-10-09,,Katie Moreno,US,P105,Beauty & Personal Care,2,449.05,Credit Card,Completed
+T218,2026-07-19,C258,James Hansen,UK,P68,Sports,3,236.62,Debit Card,Completed
+T219,2026-06-29,C287,Alyssa Winters,NG,P70,Clothing,3,422.9,Google Pay,Cancelled
+T220,2026-11-17,C275,Bonnie Warren,KE,P189,Beauty & Personal Care,4,274.24,Google Pay,Cancelled
+T1,2026-10-15,C51,Michael Stevens,US,P40,Clothing,4,70.98,Apple Pay,Cancelled
+T222,2026-08-11,C167,Heather Morales,ZA,P105,Clothing,1,375.36,Apple Pay,Cancelled
+T223,2025-12-25,C137,Ronald Rice,KE,P139,Sports,4,329.94,Credit Card,Returned
+T224,2026-03-18,C145,Courtney Davidson,CA,P183,Beauty & Personal Care,3,63.4,Apple Pay,Completed
+T225,2026-10-25,C285,Lauren Lewis,US,P43,Beauty & Personal Care,2,122.76,Credit Card,Returned
+T226,2026-01-31,C248,Deanna Freeman,ZA,P10,Beauty & Personal Care,4,378.03,Apple Pay,Returned
+T227,2026-04-23,C103,Mr. Gary Underwood MD,KE,P115,Sports,2,419.39,Apple Pay,Cancelled
+T228,2026-03-11,C59,David Osborne,KE,P127,Beauty & Personal Care,3,223.77,Credit Card,Completed
+T229,2026-01-17,C231,Russell Villanueva,CA,P107,Electronics,3,111.19,Google Pay,Completed
+T230,2026-06-16,C259,Dr. Kenneth Nielsen,FR,P174,Pet Supplies,1,417.08,Apple Pay,Cancelled
+T231,2026-07-18,C197,Debbie Jordan,UK,P165,Sports,4,261.48,Apple Pay,Returned
+T232,2025-12-04,C96,Teresa Kaufman,CA,P103,Clothing,3,146.46,Apple Pay,Cancelled
+T233,2025-12-17,,John Smith,NG,P80,Sports,3,448.16,Credit Card,Returned
+T234,2026-01-07,C295,Erica Wagner,KE,P40,Electronics,1,194.87,Credit Card,Completed
+T235,2026-04-01,C134,Scott Holloway,US,P64,Pet Supplies,4,407.68,Google Pay,Cancelled
+T236,2025-12-18,C269,James Bailey,UK,P38,Clothing,2,312.42,Google Pay,Cancelled
+T237,2026-09-04,C27,Andrea Hammond,ZA,P161,Clothing,2,174.47,Google Pay,Completed
+T238,2026-01-31,,Karen Hunt,UK,P145,Electronics,3,435.75,Debit Card,Completed
+T239,2026-10-05,C36,Danielle English,US,P12,Sports,5,175.54,Credit Card,Cancelled
+T240,2026-05-27,C34,Allen Jones,UK,P128,Beauty & Personal Care,1,393.8,Debit Card,Completed
+T241,2026-01-30,C203,Angela Rivera,FR,P99,Beauty & Personal Care,4,93.83,Credit Card,Returned
+T242,2026-08-24,C267,Charles Phillips,FR,P24,Electronics,2,32.67,Credit Card,Cancelled
+T243,2025-12-15,C179,Russell Perez,ZA,P141,Beauty & Personal Care,2,211.54,Debit Card,Completed
+T244,2026-09-14,C142,Mr. Nathan Patrick,KE,P26,Pet Supplies,5,155.56,Google Pay,Cancelled
+T245,2026-11-16,C77,Tammy Robinson,CA,P199,Electronics,5,333.34,Apple Pay,Cancelled
+T246,2026-06-22,C42,Teresa Rivas,FR,P9,Electronics,2,486.79,Credit Card,Completed
+T247,2026-02-12,C170,Hector Stafford,NG,P62,Electronics,1,30.18,Apple Pay,Completed
+T248,2026-09-15,C172,Stephanie Ramirez DDS,NG,P151,Clothing,1,284.12,Apple Pay,Returned
+T249,2026-03-05,C238,Sydney Martinez,KE,P12,Sports,1,69.43,Credit Card,Cancelled
+T250,2026-01-22,C109,Gary Stuart,CA,P135,Electronics,2,428.14,Google Pay,Returned
+T251,2025-12-10,C193,Mr. Brian Porter,ZA,P17,Beauty & Personal Care,4,462.53,Credit Card,Returned
+T252,2026-02-13,C112,Jamie Ruiz,ZA,P49,Electronics,4,153.88,Credit Card,Completed
+T253,2025-12-07,C169,Nicole Patel,UK,P48,Pet Supplies,4,94.49,Google Pay,Cancelled
+T254,2025-12-07,C167,Michael Mays,ZA,P100,Sports,2,65.82,Debit Card,Completed
+T255,2026-08-28,C10,Benjamin Hammond,KE,P101,Beauty & Personal Care,4,281.04,Google Pay,Returned
+T256,2026-07-21,C233,Tommy Taylor,ZA,P64,Beauty & Personal Care,2,455.3,Credit Card,Returned
+T257,2026-11-14,C85,Tracey King,KE,P106,Electronics,4,373.07,Debit Card,Completed
+T258,2026-08-12,C253,Brian Walls,CA,P54,Beauty & Personal Care,2,341.8,Apple Pay,Completed
+T259,2026-06-08,C9,Jill Webb,NG,P120,Sports,4,226.86,Apple Pay,Completed
+T260,2025-11-30,C239,Michael Reyes,ZA,P17,Sports,1,36.18,Credit Card,Cancelled
+T261,2026-03-24,C40,Alexis Torres,KE,P59,Pet Supplies,3,346.05,Apple Pay,Returned
+T262,2026-05-31,C106,Kenneth Bender,FR,P83,Pet Supplies,2,10.42,Debit Card,Cancelled
+T263,2025-12-31,C22,Marie Long,FR,P53,Electronics,5,481.11,Google Pay,Completed
+T264,2026-07-12,C25,Felicia Hicks,KE,P58,Pet Supplies,2,51.49,Debit Card,Returned
+T265,2026-06-16,C165,Eric Jordan,FR,P126,Pet Supplies,3,174.06,Google Pay,Cancelled
+T266,2026-04-10,C161,Carla King,ZA,P103,Sports,1,296.7,Credit Card,Completed
+T267,2026-02-07,C254,Bobby Cruz,NG,P70,Electronics,3,17.62,Credit Card,Returned
+T268,2026-04-15,C218,Maria Yu,UK,P117,Pet Supplies,1,451.67,Apple Pay,Completed
+T269,2026-06-02,C61,Eric Johnson,NG,P95,Beauty & Personal Care,3,92.71,Google Pay,Cancelled
+T270,2026-08-20,C272,Cathy Hudson,UK,P162,Electronics,-4,247.33,Apple Pay,Completed
+T271,2026-11-14,C161,Mr. Jeremy Bailey,US,P102,Pet Supplies,4,181.68,Google Pay,Returned
+T272,2026-10-30,C98,Christy Mueller,UK,P77,Sports,2,406.71,Credit Card,Completed
+T273,2026-05-29,C5,Peggy Odonnell,US,P57,Beauty & Personal Care,5,463.67,Google Pay,Returned
+T274,2026-04-03,C108,Dr. Blake Cruz,NG,P114,Clothing,2,477.34,Google Pay,Cancelled
+T275,2026-01-07,C88,Cody Dennis,NG,P48,Beauty & Personal Care,5,417.53,Apple Pay,Completed
+T276,2026-05-02,C99,Kevin Fuentes,FR,P81,Sports,4,253.97,Apple Pay,Completed
+T277,2026-09-16,C298,Amanda Hernandez,FR,P80,Beauty & Personal Care,1,28.57,Apple Pay,Completed
+T278,2026-05-07,C42,David Johnson,US,P185,Pet Supplies,3,311.37,Google Pay,Cancelled
+T279,2026-10-28,C159,Dr. Roy Williams,ZA,P10,Electronics,4,110.17,Debit Card,Cancelled
+T280,2026-03-02,C226,Tamara Brock,UK,P148,Beauty & Personal Care,3,68.6,Google Pay,Completed
+T281,2026-11-03,C275,Thomas Perez,NG,P96,Beauty & Personal Care,2,210.89,Apple Pay,Returned
+T282,2026-07-10,C154,Theresa Smith,UK,P159,Beauty & Personal Care,5,384.22,Apple Pay,Completed
+T283,2026-10-05,C246,Jose Rojas,KE,P156,Pet Supplies,5,171.84,Debit Card,Completed
+T284,2026-01-17,C189,Jennifer Johnson,NG,P23,Pet Supplies,5,401.17,Debit Card,Completed
+T285,2026-05-23,C38,Danielle White,UK,P49,Clothing,3,489.96,Debit Card,Cancelled
+T286,2026-03-17,C156,Tracy Howell,KE,P31,Electronics,2,288.6,Debit Card,Returned
+T287,2025-12-06,C116,Melissa Miles,NG,P133,Sports,1,435.95,Apple Pay,Completed
+T288,2026-04-18,C116,Gregory Lee,ZA,P140,Clothing,1,472.67,Debit Card,Completed
+T289,2026-02-25,C11,Brian Johnson,CA,P7,Electronics,3,19.28,Credit Card,Returned
+T290,2026-03-15,C1,Jacqueline Jackson,CA,P198,Beauty & Personal Care,1,423.12,Apple Pay,Returned
+T291,2026-05-07,C51,Kimberly Williams,XYZ,P21,Pet Supplies,1,161.79,Google Pay,Returned
+T292,2026-07-31,C37,Paula Bell,ZA,P12,Electronics,3,487.01,Apple Pay,Cancelled
+T293,2026-08-05,C21,Francisco Cooley,FR,P33,Electronics,3,312.21,Debit Card,Returned
+T294,2026-01-03,C40,Rebecca Hubbard PhD,NG,P168,Pet Supplies,5,295.98,Apple Pay,Returned
+T295,2025-12-31,C268,Jonathan Warren,NG,P137,Pet Supplies,2,412.76,Credit Card,Completed
+T296,2026-06-18,C147,Brandon Sanchez,ZA,P189,Electronics,4,488.96,Google Pay,Completed
+T297,2025-12-19,C284,Mrs. Bridget Lee,FR,P200,Beauty & Personal Care,3,410.59,Google Pay,Cancelled
+T298,2026-01-08,C38,Anthony Duncan,KE,P24,Sports,2,89.13,Apple Pay,Cancelled
+T299,2026-01-05,C294,Michael Moon,UK,P8,Beauty & Personal Care,3,195.06,Debit Card,Returned
+T300,2026-03-14,C179,Elizabeth Johnson,KE,P10,Beauty & Personal Care,4,98.58,Apple Pay,Returned
+T301,2026-08-16,C179,Ann Riley,CA,P17,Clothing,3,304.11,Debit Card,Completed
+T302,2025-12-16,C108,Misty Gallegos,KE,P157,Electronics,1,349.08,Credit Card,Returned
+T303,2026-05-14,C242,Miss Mariah Hart,NG,P183,Sports,5,242.53,Credit Card,Cancelled
+T304,2026-09-07,C191,Megan Kaufman,FR,P142,Electronics,5,456.94,Apple Pay,Returned
+T305,2026-05-26,C44,Brian Peterson,CA,P57,Clothing,3,118.58,Debit Card,Returned
+T1,2026-11-10,C34,Jessica Boyd,UK,P165,Electronics,2,412.82,Google Pay,Completed
+T307,2026-01-18,C208,Gregory Weaver,UK,P23,Pet Supplies,4,51.07,Debit Card,Returned
+T308,2026-07-11,C266,Brian Gutierrez,KE,P37,Pet Supplies,5,489.09,Debit Card,Completed
+T309,2026-12-23 10:07:12.565131,C99,Tanya Brown,US,P162,Electronics,1,221.61,Google Pay,Completed
+T310,2025-12-23,C108,Kayla Griffin,UK,P179,Pet Supplies,3,301.78,Credit Card,Returned
+T311,2026-02-04,C297,Sara Bartlett,UK,P147,Beauty & Personal Care,5,13.01,Google Pay,Cancelled
+T312,2026-07-10,C58,Joseph Hernandez,UK,P198,Electronics,1,458.71,Google Pay,Completed
+T313,2025-11-25,C113,Warren Baker,NG,P79,Pet Supplies,2,376.81,Debit Card,Returned
+T314,2026-10-11,C107,Mary Watson,UK,P191,Clothing,4,47.33,Apple Pay,Returned
+T315,2026-06-29,C181,Michael Freeman,FR,P116,Sports,2,136.61,Credit Card,Cancelled
+T316,2026-08-13,C236,Wesley Dillon,CA,P134,Clothing,4,356.46,Apple Pay,Completed
+T317,2026-10-09,C61,Christopher Luna,US,P5,Beauty & Personal Care,3,172.82,Google Pay,Returned
+T318,2026-01-14,C168,Robert Pierce,UK,P171,Sports,1,409.98,Apple Pay,Completed
+T319,2026-08-16,C21,Leslie Callahan,NG,P96,Pet Supplies,2,218.13,Credit Card,Completed
+T320,2026-03-25,C181,Dawn Hunt,CA,P15,Electronics,1,227.58,Debit Card,Cancelled
+T321,2026-07-01,C70,Lisa Flowers,FR,P124,Electronics,1,373.92,Apple Pay,Cancelled
+T322,2026-03-04,C234,Rebecca Ryan,NG,P114,Beauty & Personal Care,4,487.02,Credit Card,Completed
+T323,2026-09-13,C173,Olivia Thomas,ZA,P68,Clothing,2,114.69,Debit Card,Cancelled
+T324,2026-10-05,C4,Reginald Henderson,US,P175,Clothing,5,160.74,Debit Card,Returned
+T325,2026-06-24,C186,Zachary Martin,ZA,P107,Sports,5,34.58,Credit Card,Returned
+T326,2026-08-22,,Joseph Tucker,UK,P164,Sports,1,105.01,Google Pay,Returned
+T327,2026-05-09,C288,Patrick Lewis,FR,P10,Clothing,3,58.0,Google Pay,Completed
+T328,2026-12-23 10:07:12.559806,C237,Rebecca Patterson,UK,P111,Beauty & Personal Care,5,19.06,Apple Pay,Completed
+T329,2026-05-03,C284,Robin Edwards,US,P120,Pet Supplies,-4,384.28,Apple Pay,Returned
+T330,2026-03-08,C215,Richard Petty,NG,P88,Clothing,1,227.2,Apple Pay,Cancelled
+T331,2026-02-13,C50,Crystal Taylor,US,P178,Sports,3,471.49,Google Pay,Returned
+T332,2026-04-04,C104,Allen Hawkins,ZA,P169,Pet Supplies,1,308.38,Credit Card,Completed
+T333,2026-08-17,C144,Holly Maldonado,FR,P180,Clothing,4,270.18,Credit Card,Completed
+T334,2026-02-22,C31,Darrell Smith,NG,P156,Sports,5,247.55,Credit Card,Cancelled
+T335,2026-11-06,C172,Stephen Lawson,FR,P123,Electronics,5,485.01,Google Pay,Completed
+T336,2026-04-09,C260,Angelica Baker,CA,P48,Sports,3,433.37,Google Pay,Cancelled
+T337,2026-05-23,C102,Eric Kane,ZA,P33,Sports,4,486.48,Credit Card,Cancelled
+T338,2026-08-11,C78,Rachel Barnett,FR,P105,Sports,4,336.13,Google Pay,Cancelled
+T339,2026-01-29,C263,Breanna Martin,NG,P49,Sports,4,484.9,Google Pay,Cancelled
+T340,2026-03-21,C213,Tracy Long,US,P195,Electronics,1,479.38,Credit Card,Returned
+T341,2025-12-26,C156,Joshua James,FR,P93,Clothing,4,343.78,Debit Card,Returned
+T342,2026-04-07,C63,James Lee,XYZ,P40,Beauty & Personal Care,1,404.56,Debit Card,Cancelled
+T343,2026-04-12,C239,Anthony Freeman,NG,P125,Electronics,5,277.43,Credit Card,Cancelled
+T344,2026-05-21,C287,Dave Stevens,FR,P121,Sports,5,265.45,Apple Pay,Completed
+T345,2026-06-01,C24,Leslie Clark,ZA,P48,Electronics,2,272.95,Credit Card,Returned
+T346,2026-10-07,C258,Mark Marsh,CA,P81,Sports,2,45.83,Google Pay,Returned
+T347,2026-08-16,C19,Joseph Carlson,UK,P137,Electronics,3,362.08,Debit Card,Returned
+T348,2026-11-08,C114,Sean Cooper,FR,P95,Clothing,4,493.11,Apple Pay,Completed
+T349,2026-03-13,C66,Fred Brown,XYZ,P152,Pet Supplies,3,258.42,Google Pay,Completed
+T350,2026-05-27,C155,Larry Thompson,NG,P191,Sports,2,325.47,Google Pay,Completed
+T351,2026-04-27,C199,Caitlin Thompson,ZA,P169,Electronics,5,139.14,Debit Card,Completed
+T352,2026-08-25,C100,Karen Gonzalez,UK,P79,Clothing,5,222.64,Credit Card,Cancelled
+T353,2026-12-23 10:07:12.571365,C266,Matthew Webster,UK,P66,Clothing,4,452.91,Credit Card,Completed
+T354,2026-07-04,C225,Corey Moore,US,P8,Sports,5,51.45,Credit Card,Completed
+T355,2025-12-17,C59,Henry Quinn,UK,P50,Pet Supplies,2,172.47,Debit Card,Completed
+T356,2025-12-26,C222,Jessica Buck,UK,P126,Clothing,2,338.42,Debit Card,Returned
+T357,2026-08-15,C259,Latoya Todd,KE,P9,Electronics,2,59.87,Debit Card,Returned
+T358,2026-03-24,C164,Katherine Phelps,US,P45,Beauty & Personal Care,1,261.02,Debit Card,Completed
+T359,2026-06-12,C180,Andrew Barnett,ZA,P25,Sports,3,473.65,Debit Card,Cancelled
+T360,2026-07-22,C137,Anthony Case,XYZ,P167,Pet Supplies,1,270.66,Debit Card,Cancelled
+T361,2025-12-15,C71,Andrea Lang,UK,P46,Pet Supplies,2,312.22,Google Pay,Completed
+T362,2026-01-28,C46,Evelyn Thomas,US,P82,Beauty & Personal Care,1,177.63,Credit Card,Cancelled
+T363,2026-09-02,C269,Jeffrey Allen,NG,P63,Sports,5,429.0,Credit Card,Completed
+T364,2026-08-25,C207,Joshua Owens,NG,P142,Pet Supplies,2,167.72,Google Pay,Returned
+T365,2026-03-31,C9,Caleb Hernandez,KE,P69,Pet Supplies,2,239.21,Apple Pay,Returned
+T366,2026-10-05,C114,Walter Castillo,CA,P26,Clothing,4,94.39,Google Pay,Cancelled
+T367,2025-12-13,C241,Francisco Bishop,KE,P60,Sports,3,140.53,Credit Card,Cancelled
+T368,2026-03-23,C48,Brian Armstrong,UK,P36,Sports,1,148.15,Google Pay,Returned
+T369,2026-06-05,C8,Jeremy Gomez,ZA,P113,Electronics,1,164.65,Credit Card,Returned
+T370,2026-04-04,C3,Misty Brady,ZA,P38,Clothing,3,469.91,Debit Card,Cancelled
+T371,2026-07-09,C175,Kenneth Reese,ZA,P43,Pet Supplies,4,250.41,Apple Pay,Returned
+T372,2026-08-24,C140,James Faulkner,UK,P78,Pet Supplies,5,217.75,Credit Card,Returned
+T373,2026-06-18,C210,Amanda Leon,FR,P48,Sports,4,323.82,Credit Card,Cancelled
+T374,2026-05-18,C40,Alexis Howard,NG,P105,Pet Supplies,3,395.77,Debit Card,Completed
+T375,2026-06-17,C114,Tiffany Harper,KE,P31,Pet Supplies,4,72.42,Apple Pay,Completed
+T376,2026-07-02,C104,Rebecca Zamora,KE,P110,Electronics,3,357.95,Credit Card,Returned
+T377,2026-09-26,C123,Scott Obrien,NG,P86,Electronics,2,106.95,Google Pay,Returned
+T378,2026-09-07,C251,Aaron Hall,UK,P124,Sports,4,54.6,Apple Pay,Cancelled
+T379,2026-11-20,C295,Sara Reyes,US,P143,Pet Supplies,4,219.19,Google Pay,Cancelled
+T380,2026-04-16,C92,William Vega,KE,P10,Sports,1,414.53,Google Pay,Returned
+T381,2026-11-12,C172,Anthony Garcia,US,P35,Electronics,4,71.03,Credit Card,Cancelled
+T382,2026-09-26,C98,Jeffrey Rivers,FR,P58,Pet Supplies,1,223.86,Google Pay,Cancelled
+T383,2026-10-31,C59,Bryan Palmer,ZA,P39,Pet Supplies,1,477.5,Debit Card,Returned
+T384,2026-05-14,C187,Brenda Watson,CA,P96,Beauty & Personal Care,1,377.6,Credit Card,Cancelled
+T385,2026-01-19,C69,Paul Watts DDS,US,P72,Electronics,3,399.53,Credit Card,Cancelled
+T386,2026-10-20,C135,Benjamin Stone,CA,P100,Pet Supplies,1,183.23,Google Pay,Completed
+T387,2026-08-28,C205,Shawn Jones,FR,P47,Sports,3,48.56,Google Pay,Returned
+T388,2026-07-22,C119,Tina Ruiz,FR,P157,Pet Supplies,3,404.99,Debit Card,Returned
+T389,2026-04-02,C8,George Thompson,UK,P178,Clothing,3,135.34,Apple Pay,Completed
+T390,2026-11-13,C61,Dawn Bowers,US,P120,Beauty & Personal Care,2,301.66,Credit Card,Completed
+T391,2026-04-22,C177,Ashley Schultz,FR,P28,Electronics,5,345.68,Credit Card,Returned
+T392,2026-05-20,C144,James Pollard,US,P165,Electronics,2,209.6,Debit Card,Returned
+T393,2026-04-09,C118,Frank Tyler,ZA,P117,Beauty & Personal Care,4,405.74,Google Pay,Cancelled
+T394,2026-07-12,C44,Brent Garcia,FR,P28,Beauty & Personal Care,5,276.52,Google Pay,Cancelled
+T395,2026-04-08,C252,Kimberly Smith,US,P49,Sports,1,464.54,Debit Card,Cancelled
+T396,2026-01-16,C215,Jerry Smith,NG,P29,Pet Supplies,4,77.4,Apple Pay,Returned
+T397,2026-02-13,C31,Natalie Webster,KE,P132,Pet Supplies,5,350.78,Google Pay,Completed
+T398,2026-09-05,C82,Tonya Johnson,XYZ,P94,Electronics,5,180.2,Debit Card,Returned
+T399,2026-11-01,C207,Diana Rojas,CA,P148,Sports,5,460.24,Google Pay,Completed
+T400,2026-07-21,C229,Jason Valdez,FR,P49,Pet Supplies,2,437.03,Google Pay,Completed
+T401,2026-04-26,C295,Amanda Boyer,KE,P78,Pet Supplies,5,252.31,Google Pay,Returned
+T402,2026-05-11,C193,George Strong,KE,P155,Clothing,4,191.25,Apple Pay,Completed
+T403,2026-06-05,C27,Michael Hardy,FR,P172,Sports,4,351.54,Credit Card,Returned
+T404,2026-10-05,C233,Cory Macias,ZA,P47,Electronics,3,423.05,Credit Card,Cancelled
+T405,2026-10-05,C103,Joan Davis,UK,P176,Clothing,2,98.97,Google Pay,Completed
+T406,2026-06-18,C178,Mary Smith,KE,P50,Clothing,2,338.52,Debit Card,Cancelled
+T407,2026-03-11,C256,Jenna Scott,CA,P21,Beauty & Personal Care,4,342.95,Debit Card,Returned
+T408,2026-01-20,C143,Robert Valdez,ZA,P67,Sports,3,56.37,Apple Pay,Completed
+T409,2026-01-12,C92,Elizabeth Brown,CA,P50,Beauty & Personal Care,5,494.77,Google Pay,Completed
+T410,2026-10-13,C59,Denise Willis,CA,P27,Beauty & Personal Care,2,329.8,Apple Pay,Returned
+T411,2026-07-23,C175,John Torres,NG,P1,Clothing,2,120.34,Credit Card,Completed
+T412,2026-05-18,C200,Ethan Chavez,ZA,P177,Pet Supplies,5,487.11,Apple Pay,Cancelled
+T413,2026-07-04,C95,Angela Stevenson,KE,P187,Pet Supplies,4,498.11,Apple Pay,Cancelled
+T414,2026-08-16,C210,Angela Braun,US,P119,Sports,2,350.46,Google Pay,Completed
+T415,2025-12-22,C253,Randy Lane,NG,P49,Clothing,5,338.48,Google Pay,Returned
+T416,2026-09-01,C52,Shelley Chang,UK,P4,Pet Supplies,1,237.22,Apple Pay,Completed
+T417,2026-10-12,C3,Alan Boyer,ZA,P69,Pet Supplies,4,326.9,Credit Card,Cancelled
+T418,2026-04-01,C232,Samuel Mercado,FR,P67,Beauty & Personal Care,5,203.71,Google Pay,Cancelled
+T419,2026-03-12,C54,Sarah Cooper,ZA,P53,Clothing,4,233.49,Debit Card,Returned
+T420,2026-07-11,C202,Danielle Torres MD,FR,P129,Sports,1,104.29,Credit Card,Cancelled
+T421,2026-11-05,C129,Sandra Ryan,ZA,P98,Pet Supplies,5,449.65,Debit Card,Returned
+T422,2026-06-24,C24,Mark Whitehead,NG,P173,Electronics,5,385.02,Apple Pay,Returned
+T423,2026-01-15,C18,Kim Camacho,ZA,P169,Sports,1,94.66,Credit Card,Cancelled
+T424,2026-10-30,C181,Dennis Perez,FR,P125,Pet Supplies,1,284.09,Debit Card,Cancelled
+T425,2026-10-17,C249,Jennifer Bates,NG,P2,Clothing,2,152.57,Credit Card,Completed
+T426,2026-01-23,C13,Alvin Travis,UK,P91,Sports,1,218.11,Apple Pay,Completed
+T427,2025-12-07,C51,Nathaniel Thompson,US,P60,Sports,1,79.07,Debit Card,Cancelled
+T428,2026-11-04,C38,Christian Lewis,NG,P105,Beauty & Personal Care,2,43.8,Apple Pay,Completed
+T429,2026-11-07,C54,Deborah Hughes,KE,P198,Clothing,5,402.22,Debit Card,Cancelled
+T430,2026-05-20,C70,Lori Perez,ZA,P103,Pet Supplies,1,217.59,Google Pay,Completed
+T431,2025-12-29,C291,John Castro,CA,P138,Electronics,4,203.08,Apple Pay,Cancelled
+T432,2025-11-30,C289,Lisa Burke,US,P36,Clothing,5,366.96,Google Pay,Completed
+T433,2026-05-22,C111,Nancy Lewis,US,P102,Sports,5,185.34,Apple Pay,Completed
+T434,2026-05-17,C22,Lisa Price,UK,P102,Pet Supplies,3,460.54,Google Pay,Cancelled
+T435,2026-01-17,C157,Robert Savage,UK,P58,Electronics,3,170.0,Credit Card,Completed
+T436,2026-03-16,C20,Amy Miller,US,P102,Beauty & Personal Care,4,476.79,Credit Card,Completed
+T437,2026-04-24,C201,Blake West,ZA,P159,Electronics,2,248.94,Apple Pay,Returned
+T438,2026-05-26,C188,Jennifer Howard,UK,P150,Electronics,4,57.17,Debit Card,Returned
+T439,2026-08-20,C234,Melinda Rose,KE,P12,Beauty & Personal Care,2,27.24,Debit Card,Completed
+T440,2026-11-08,C10,John Thomas,UK,P127,Clothing,4,461.13,Debit Card,Completed
+T441,2026-10-29,C245,Jacqueline Johnson,FR,P44,Clothing,5,488.41,Debit Card,Completed
+T442,2026-07-14,C57,Stephanie Moore,FR,P81,Clothing,1,-24.597160809714715,Credit Card,Cancelled
+T443,2026-02-03,C117,Tanner Barber,US,P46,Pet Supplies,1,481.73,Google Pay,Completed
+T444,2026-02-06,C180,Justin Chavez,ZA,P21,Clothing,2,261.44,Credit Card,Returned
+T445,2026-09-13,C39,Shannon Newman,KE,P37,Clothing,4,276.26,Credit Card,Completed
+T446,2026-01-18,C258,William Schmidt,ZA,P41,Pet Supplies,4,377.65,Apple Pay,Returned
+T447,2025-12-26,C246,Justin Cantu,UK,P141,Beauty & Personal Care,2,383.42,Debit Card,Cancelled
+T448,2026-08-12,C50,Kelly Jensen,US,P53,Clothing,2,29.99,Debit Card,Completed
+T449,2026-07-29,C115,Roger Ward,ZA,P133,Clothing,5,451.44,Debit Card,Completed
+T450,2026-10-02,C300,Anne Haas,FR,P146,Sports,1,278.24,Google Pay,Cancelled
+T451,2026-01-06,C218,Susan Bartlett,NG,P29,Sports,1,295.83,Credit Card,Returned
+T452,2026-01-17,C82,Ronald Jefferson,FR,P69,Sports,4,228.2,Google Pay,Cancelled
+T453,2025-12-28,C190,Timothy Sloan,ZA,P114,Pet Supplies,4,410.51,Apple Pay,Completed
+T454,2026-11-19,C225,Peter Lee,FR,P70,Pet Supplies,3,234.62,Google Pay,Cancelled
+T455,2026-01-15,C95,Mr. Richard Robinson,ZA,P150,Electronics,5,254.26,Apple Pay,Cancelled
+T456,2026-01-31,C72,Robert Paul,CA,P153,Beauty & Personal Care,2,235.49,Google Pay,Completed
+T457,2026-02-27,C140,Alexander Delgado,FR,P175,Sports,1,36.52,Apple Pay,Cancelled
+T458,2026-07-12,C216,Clinton Smith,NG,P46,Pet Supplies,5,489.05,Debit Card,Returned
+T459,2026-06-23,C185,David Murphy,CA,P159,Beauty & Personal Care,4,73.2,Apple Pay,Returned
+T460,2026-09-23,C219,Ashley Miller,KE,P130,Electronics,3,448.11,Google Pay,Completed
+T461,2025-11-24,C231,Philip Nichols,ZA,P23,Clothing,4,101.48,Google Pay,Returned
+T462,2026-06-05,C111,Laura Arnold,UK,P5,Pet Supplies,2,381.47,Google Pay,Completed
+T463,2026-07-28,C166,Daniel Johnson,ZA,P180,Clothing,1,206.27,Debit Card,Completed
+T464,2026-02-26,C239,Edwin Conner,ZA,P174,Electronics,1,424.51,Debit Card,Cancelled
+T465,2026-08-14,C255,Tracy Baker,NG,P133,Beauty & Personal Care,1,430.98,Credit Card,Completed
+T466,2026-07-21,C172,Laura Murphy,ZA,P132,Sports,1,35.42,Debit Card,Returned
+T467,2026-05-02,C43,Hannah Brandt,ZA,P138,Clothing,2,280.62,Apple Pay,Returned
+T468,2026-09-28,C56,Juan Atkins,NG,P134,Pet Supplies,5,157.87,Apple Pay,Returned
+T469,2026-05-27,C74,Carolyn Williams,NG,P63,Sports,2,97.74,Apple Pay,Completed
+T470,2026-05-08,C240,Daniel Fowler,UK,P192,Sports,3,496.38,Apple Pay,Completed
+T471,2026-03-14,C149,Ryan Byrd,UK,P189,Clothing,2,128.35,Google Pay,Completed
+T472,2026-10-12,C61,Steven Parker,US,P34,Beauty & Personal Care,4,53.99,Credit Card,Completed
+T473,2026-03-26,C249,Andrew Stafford,FR,P90,Pet Supplies,4,198.12,Apple Pay,Cancelled
+T474,2026-08-30,C86,James Hopkins,US,P154,Clothing,4,77.9,Debit Card,Completed
+T475,2025-12-20,C105,David Black,US,P163,Beauty & Personal Care,1,475.2,Credit Card,Cancelled
+T476,2026-09-03,C248,Bobby Medina,UK,P35,Electronics,4,358.86,Apple Pay,Returned
+T477,2026-08-05,C273,Rebecca Grimes MD,KE,P154,Sports,4,226.57,Credit Card,Completed
+T478,2026-05-19,C68,Scott Clark,FR,P86,Clothing,1,100.25,Debit Card,Completed
+T479,2026-04-17,C201,John Johnson,UK,P154,Beauty & Personal Care,3,495.1,Apple Pay,Completed
+T480,2026-09-27,C33,Edward Johnson,NG,P107,Clothing,2,79.05,Debit Card,Returned
+T481,2026-08-03,C154,Kristine Mcguire,KE,P133,Electronics,1,469.81,Credit Card,Returned
+T482,2026-05-01,C166,Bradley Conway,ZA,P127,Pet Supplies,2,238.65,Debit Card,Cancelled
+T483,2026-03-23,C148,Joy Lewis,ZA,P126,Sports,3,-52.63155255540405,Google Pay,Completed
+T484,2026-02-25,C168,Andrew Wilson,UK,P143,Sports,1,270.94,Google Pay,Cancelled
+T485,2026-11-02,C110,Allison Brooks,US,P122,Clothing,3,454.4,Google Pay,Returned
+T486,2026-11-08,C207,Erin Hardy,ZA,P171,Electronics,1,18.13,Google Pay,Returned
+T487,2026-07-14,C217,Bryce Lee,FR,P132,Pet Supplies,5,359.94,Apple Pay,Cancelled
+T488,2026-05-21,C42,Erika Camacho,ZA,P99,Sports,1,148.72,Apple Pay,Cancelled
+T489,2026-02-19,C216,Deborah Mahoney,FR,P174,Sports,5,399.19,Apple Pay,Completed
+T490,2026-03-02,C289,Sarah Cruz,KE,P79,Electronics,4,410.29,Google Pay,Completed
+T491,2026-05-02,C153,Alexis Smith,KE,P168,Sports,3,291.73,Credit Card,Cancelled
+T492,2026-10-25,C293,Jodi Davis,KE,P111,Beauty & Personal Care,5,494.5,Credit Card,Completed
+T493,2026-05-13,C132,Joseph James,UK,P147,Beauty & Personal Care,5,384.24,Google Pay,Returned
+T1,2026-09-14,C219,Catherine Greene,ZA,P147,Clothing,3,369.66,Apple Pay,Completed
+T495,2026-03-16,C75,Dennis Hicks,ZA,P157,Clothing,5,453.19,Debit Card,Returned
+T496,2026-04-08,C14,Timothy Cabrera,ZA,P136,Beauty & Personal Care,2,296.82,Credit Card,Cancelled
+T497,2026-03-10,,Michelle Myers,KE,P170,Sports,1,131.06,Apple Pay,Returned
+T498,2026-10-15,C91,Tammy Smith,XYZ,P154,Clothing,5,217.91,Google Pay,Completed
+T499,2026-10-25,C299,Daniel Contreras,UK,P4,Sports,5,280.23,Google Pay,Completed
+T500,2026-08-03,C268,Mr. Fred Lee II,CA,P175,Pet Supplies,5,54.44,Google Pay,Returned
+T501,2026-05-24,C8,Patricia Gonzales,ZA,P197,Beauty & Personal Care,5,485.05,Apple Pay,Cancelled
+T502,2026-08-21,C176,Gina Rubio,NG,P1,Sports,5,163.27,Apple Pay,Cancelled
+T503,2026-09-06,C245,Jade Meza,US,P107,Sports,5,382.72,Google Pay,Returned
+T504,2026-07-14,C164,Jenna Moon,ZA,P23,Pet Supplies,3,140.07,Apple Pay,Completed
+T505,2026-04-01,C54,Jennifer Vincent,CA,P188,Clothing,3,434.88,Debit Card,Returned
+T506,2026-04-27,C195,Randall Simpson,KE,P128,Clothing,5,225.28,Google Pay,Completed
+T507,2026-03-18,C26,Monica Perkins,ZA,P50,Beauty & Personal Care,1,245.49,Google Pay,Completed
+T508,2026-10-19,C115,Joshua Herman,ZA,P178,Pet Supplies,1,449.62,Google Pay,Cancelled
+T509,2026-11-11,C100,Kyle Ortiz,UK,P13,Electronics,5,208.17,Google Pay,Cancelled
+T510,2026-11-22,C36,James Nelson,ZA,P109,Sports,3,147.24,Credit Card,Completed
+T511,2026-07-21,C266,Michael Sanders,US,P22,Sports,5,390.27,Debit Card,Cancelled
+T512,2026-03-21,C187,Aaron Collins,UK,P144,Electronics,5,170.77,Debit Card,Returned
+T513,2026-03-27,C269,Lauren Taylor,FR,P183,Clothing,1,80.53,Google Pay,Returned
+T514,2026-03-25,C7,Maria Knapp,KE,P196,Pet Supplies,5,88.43,Google Pay,Cancelled
+T515,2026-10-21,C244,Richard Reyes,CA,P23,Clothing,2,56.41,Credit Card,Cancelled
+T516,2026-01-09,C300,Lori Vega,FR,P55,Beauty & Personal Care,1,43.5,Google Pay,Completed
+T517,2026-08-12,C249,Billy Harrington,KE,P173,Sports,1,295.24,Apple Pay,Completed
+T518,2026-06-29,C269,Michael Webb,ZA,P125,Beauty & Personal Care,5,446.03,Apple Pay,Completed
+T519,2026-08-07,C125,Anita Lopez,FR,P10,Beauty & Personal Care,1,187.12,Google Pay,Returned
+T520,2026-01-27,C150,Angelica Guerrero,UK,P53,Clothing,4,298.62,Google Pay,Cancelled
+T521,2026-05-17,C168,Daniel Taylor,NG,P190,Sports,5,408.7,Apple Pay,Returned
+T522,2026-11-01,C200,William Moore,XYZ,P5,Clothing,3,499.39,Google Pay,Completed
+T523,2026-11-08,C129,Michael Kidd,UK,P124,Sports,4,480.79,Credit Card,Cancelled
+T524,2026-06-09,C29,David Williams,US,P106,Clothing,4,469.98,Google Pay,Completed
+T1,2026-03-03,C285,Ashley Roth,ZA,P107,Electronics,2,132.25,Apple Pay,Returned
+T526,2025-12-04,C287,Amber Flynn,UK,P170,Beauty & Personal Care,5,131.36,Apple Pay,Returned
+T527,2026-12-23 10:07:12.557290,C240,Rodney Lee,US,P177,Electronics,3,314.8,Apple Pay,Cancelled
+T528,2026-08-31,C236,Sharon Gardner,KE,P165,Pet Supplies,-1,169.99,Apple Pay,Cancelled
+T529,2026-12-23 10:07:12.571757,C20,Brenda Hawkins,US,P109,Beauty & Personal Care,2,48.19,Apple Pay,Returned
+T530,2026-10-16,C158,Kristine Conner,UK,P171,Beauty & Personal Care,2,400.7,Apple Pay,Returned
+T531,2026-05-13,C74,Tracy Parker,CA,P70,Beauty & Personal Care,4,167.25,Google Pay,Completed
+T532,2026-08-12,C113,James Taylor,NG,P163,Beauty & Personal Care,2,270.86,Google Pay,Completed
+T533,2026-07-30,C151,Debra Martinez,KE,P149,Sports,5,43.79,Google Pay,Completed
+T534,2026-10-30,C46,Peter Padilla,FR,P11,Beauty & Personal Care,4,393.32,Google Pay,Returned
+T535,2026-01-18,C129,Diane Obrien,KE,P8,Pet Supplies,3,386.86,Credit Card,Returned
+T536,2026-03-11,C21,Marilyn Livingston,CA,P4,Pet Supplies,2,233.31,Google Pay,Cancelled
+T537,2026-04-13,C81,Lisa Torres,XYZ,P30,Electronics,1,177.64,Credit Card,Cancelled
+T538,2026-05-02,C57,Donna Powell,FR,P197,Pet Supplies,5,487.52,Apple Pay,Returned
+T539,2025-12-03,C189,Sydney Mills,ZA,P63,Beauty & Personal Care,5,306.75,Apple Pay,Returned
+T540,2026-03-21,C53,Brandon Stevens,NG,P62,Sports,2,486.75,Debit Card,Cancelled
+T541,2026-06-27,C99,Gina Morgan,FR,P65,Clothing,4,151.61,Apple Pay,Cancelled
+T542,2026-04-22,C188,Timothy Drake,KE,P169,Electronics,3,286.33,Apple Pay,Completed
+T543,2026-08-21,C68,Jared Nelson,KE,P30,Beauty & Personal Care,2,276.3,Google Pay,Completed
+T544,2026-08-07,C114,Susan Davenport,FR,P24,Sports,1,163.17,Google Pay,Completed
+T545,2026-10-17,C169,Shannon Dickerson,CA,P52,Electronics,3,318.48,Apple Pay,Cancelled
+T546,2026-05-06,C247,Christina Flores,FR,P178,Sports,5,420.14,Apple Pay,Cancelled
+T547,2026-09-01,C276,Jason Chandler,US,P24,Clothing,5,358.55,Debit Card,Cancelled
+T548,2026-04-06,C264,Eric Murphy,FR,P122,Sports,1,468.49,Debit Card,Completed
+T549,2026-02-13,C205,Rebecca Thompson,FR,P135,Clothing,3,27.92,Google Pay,Cancelled
+T550,2026-02-01,C286,Gina Hale,CA,P127,Pet Supplies,3,444.47,Credit Card,Completed
+T551,2026-05-11,C26,Linda York,UK,P82,Electronics,3,58.85,Google Pay,Cancelled
+T552,2026-06-15,C286,Jennifer Brown,FR,P66,Clothing,5,393.55,Credit Card,Cancelled
+T553,2026-09-01,C246,Andrew Matthews,UK,P191,Electronics,3,398.38,Apple Pay,Completed
+T554,2026-01-16,C74,Eric Kaiser,US,P131,Sports,5,330.34,Debit Card,Completed
+T555,2026-05-03,C73,Leslie Diaz,KE,P28,Clothing,5,40.71,Apple Pay,Returned
+T556,2026-11-16,C296,Dr. Denise Welch,CA,P77,Sports,5,336.37,Google Pay,Returned
+T557,2026-02-27,C234,Sara Maynard,NG,P119,Sports,4,393.24,Debit Card,Completed
+T558,2026-12-23 10:07:12.560742,C68,Jessica Davis,FR,P200,Electronics,5,35.05,Debit Card,Cancelled
+T559,2026-07-23,C68,Ruben Thomas,CA,P168,Pet Supplies,1,224.58,Google Pay,Completed
+T560,2026-10-31,C166,Matthew Baldwin,ZA,P45,Pet Supplies,2,179.96,Credit Card,Cancelled
+T561,2026-05-29,C15,David Matthews,CA,P1,Pet Supplies,3,31.03,Google Pay,Returned
+T562,2026-01-20,C144,Rebecca Martinez,FR,P102,Beauty & Personal Care,3,434.89,Apple Pay,Cancelled
+T563,2026-10-11,C230,Stephanie Sanders,KE,P127,Clothing,4,356.95,Apple Pay,Returned
+T564,2026-02-06,C60,Elizabeth Benjamin,US,P143,Beauty & Personal Care,1,100.01,Debit Card,Completed
+T565,2026-08-17,C222,Laura Holland,CA,P118,Beauty & Personal Care,5,137.6,Apple Pay,Completed
+T566,2026-08-10,C220,Cynthia Price,KE,P158,Electronics,2,463.9,Google Pay,Returned
+T567,2026-05-11,C209,Lance Barry,CA,P193,Electronics,3,370.11,Debit Card,Cancelled
+T568,2026-11-11,C269,Lisa Robinson,US,P98,Electronics,4,422.37,Google Pay,Completed
+T569,2026-06-18,C226,Carlos Williams,US,P97,Beauty & Personal Care,4,367.42,Credit Card,Returned
+T570,2025-12-24,C130,Diane Walters,CA,P35,Pet Supplies,1,100.37,Debit Card,Cancelled
+T571,2026-04-14,C28,Leslie Jones,US,P177,Beauty & Personal Care,4,442.07,Credit Card,Completed
+T572,2026-09-23,C229,Nicole Kelly,ZA,P63,Clothing,1,79.5,Debit Card,Completed
+T573,2025-12-13,C115,Heather Kelly,NG,P7,Clothing,-3,369.88,Credit Card,Completed
+T574,2026-02-28,C196,Martin Ross,UK,P5,Sports,2,53.39,Google Pay,Completed
+T575,2026-03-23,C138,Lauren Young,US,P21,Clothing,4,462.43,Google Pay,Returned
+T576,2026-06-02,C168,James Warren,ZA,P18,Sports,1,392.26,Google Pay,Completed
+T577,2026-06-28,C299,Janet Murphy,US,P40,Electronics,4,119.84,Google Pay,Cancelled
+T578,2026-05-07,C198,Sherry Lee,UK,P169,Beauty & Personal Care,1,317.48,Debit Card,Cancelled
+T579,2026-06-27,C43,William Diaz,FR,P69,Clothing,2,316.65,Google Pay,Completed
+T580,2026-03-12,C80,Michelle Harris,KE,P5,Electronics,1,323.47,Credit Card,Cancelled
+T581,2026-08-18,C111,Elizabeth Gross,KE,P97,Sports,3,227.71,Debit Card,Cancelled
+T582,2025-12-03,C234,Tara Fisher,ZA,P171,Beauty & Personal Care,5,83.9,Google Pay,Cancelled
+T583,2026-01-24,C147,Jennifer Mathews,XYZ,P89,Beauty & Personal Care,5,242.02,Debit Card,Cancelled
+T584,2025-12-29,C39,Patrick Walker,US,P14,Beauty & Personal Care,5,297.07,Credit Card,Returned
+T585,2026-11-04,C169,Kelsey Sanders,NG,P146,Electronics,5,290.23,Debit Card,Returned
+T586,2026-01-13,C201,Debra Johnson,NG,P26,Clothing,4,71.05,Google Pay,Cancelled
+T587,2026-11-13,C171,Rodney Willis,NG,P39,Sports,1,17.62,Apple Pay,Returned
+T588,2025-12-22,C90,Jordan Curtis,CA,P150,Beauty & Personal Care,1,278.21,Google Pay,Completed
+T589,2026-10-10,C81,John Lee DDS,ZA,P166,Sports,4,199.75,Credit Card,Returned
+T590,2025-11-29,C41,Lori Burke,UK,P180,Beauty & Personal Care,5,352.67,Debit Card,Cancelled
+T591,2026-04-03,C253,Dennis Andrews,ZA,P170,Electronics,1,243.4,Credit Card,Returned
+T592,2026-10-12,C37,Melody Baker,CA,P101,Electronics,4,237.12,Credit Card,Completed
+T593,2026-04-06,C1,Scott Daniels,NG,P15,Pet Supplies,1,457.0,Debit Card,Cancelled
+T594,2026-05-30,C209,Michelle Guerrero,CA,P169,Sports,5,319.34,Apple Pay,Returned
+T595,2026-01-11,C219,Nichole Cole,ZA,P103,Clothing,4,125.87,Apple Pay,Completed
+T596,2025-12-13,C270,Marvin Ortega,UK,P151,Pet Supplies,5,462.82,Debit Card,Returned
+T597,2026-11-17,C177,Erica Horton,FR,P191,Clothing,3,79.87,Apple Pay,Cancelled
+T598,2026-09-12,C165,Morgan Lewis,NG,P161,Electronics,2,329.98,Debit Card,Returned
+T599,2026-09-30,C164,Megan Davis,FR,P159,Pet Supplies,3,141.8,Google Pay,Cancelled
+T600,2026-04-05,C82,Jeremy Jackson,XYZ,P120,Electronics,1,363.7,Apple Pay,Cancelled
+T601,2026-08-29,C19,Kathryn Ramsey DDS,NG,P39,Sports,1,278.2,Credit Card,Completed
+T602,2026-05-29,C88,Steven Peterson,CA,P190,Pet Supplies,4,45.39,Apple Pay,Returned
+T603,2026-01-26,C189,William Hanson,UK,P19,Pet Supplies,2,412.88,Credit Card,Cancelled
+T604,2025-11-24,C101,Philip Gutierrez,UK,P169,Electronics,3,305.06,Google Pay,Returned
+T605,2026-05-31,C64,Michael Jones,CA,P26,Beauty & Personal Care,5,128.5,Credit Card,Returned
+T606,2026-03-21,C259,Christine Wright,NG,P132,Clothing,1,165.83,Credit Card,Cancelled
+T607,2025-11-26,C178,Heather Chang,KE,P51,Electronics,3,41.31,Debit Card,Cancelled
+T608,2026-11-07,C254,Dr. Susan Gonzalez DDS,FR,P197,Electronics,3,193.16,Debit Card,Completed
+T609,2026-09-02,C10,Thomas Rose,UK,P195,Beauty & Personal Care,3,26.74,Apple Pay,Returned
+T610,2026-07-31,C37,Oscar Snyder,UK,P41,Pet Supplies,4,346.35,Google Pay,Returned
+T1,2026-10-22,C216,Kevin Bowers,CA,P112,Pet Supplies,4,106.95,Debit Card,Completed
+T612,2026-10-30,C109,George Jordan,CA,P147,Pet Supplies,1,317.9,Google Pay,Returned
+T613,2026-08-30,C284,Isaac Robinson,NG,P61,Clothing,5,334.6,Credit Card,Returned
+T614,2026-07-29,C63,Scott Keller,UK,P102,Electronics,2,425.33,Credit Card,Completed
+T615,2026-03-02,C164,Edward Anderson,UK,P151,Electronics,5,324.55,Debit Card,Completed
+T616,2026-02-02,C13,Zachary Kim,CA,P142,Electronics,4,255.12,Google Pay,Completed
+T617,2025-12-05,C298,Thomas Mccoy,US,P33,Electronics,5,50.49,Credit Card,Completed
+T618,2026-06-02,C89,Kevin Williams,FR,P37,Beauty & Personal Care,2,253.15,Google Pay,Cancelled
+T619,2026-11-05,C27,Taylor Roberts,CA,P200,Pet Supplies,2,59.74,Google Pay,Cancelled
+T620,2026-10-24,C213,Judy Ford,ZA,P184,Electronics,2,169.81,Apple Pay,Returned
+T621,2025-12-19,C150,Timothy Stanley DDS,ZA,P54,Sports,5,59.72,Apple Pay,Completed
+T622,2026-03-27,C19,Shannon Beard,CA,P85,Pet Supplies,5,234.7,Credit Card,Cancelled
+T623,2025-12-31,C78,Christy Mclaughlin,CA,P88,Electronics,4,198.8,Credit Card,Cancelled
+T624,2026-05-15,C254,Tracy Green,US,P143,Beauty & Personal Care,3,438.3,Debit Card,Cancelled
+T625,2026-10-23,C123,Richard Anderson,KE,P142,Beauty & Personal Care,4,22.17,Credit Card,Returned
+T626,2026-08-08,C67,William Christensen,US,P102,Pet Supplies,4,203.8,Apple Pay,Cancelled
+T627,2026-07-15,C217,Sarah Wallace,KE,P149,Sports,4,81.19,Credit Card,Returned
+T628,2026-04-06,C161,Caitlin Preston,KE,P5,Pet Supplies,4,339.11,Google Pay,Cancelled
+T629,2026-05-03,C157,Tina Russell,US,P48,Beauty & Personal Care,4,262.48,Google Pay,Completed
+T630,2026-09-11,C42,Whitney Smith,CA,P166,Pet Supplies,5,137.56,Google Pay,Completed
+T631,2026-06-03,C181,Sierra Hunt,XYZ,P111,Sports,4,377.89,Google Pay,Completed
+T632,2026-04-02,C113,Kristin Macdonald,KE,P84,Sports,4,243.9,Apple Pay,Returned
+T633,2026-09-25,,Kathryn Jones,FR,P175,Sports,3,417.43,Google Pay,Cancelled
+T634,2026-01-06,C65,Gerald Taylor,ZA,P173,Electronics,4,435.71,Apple Pay,Returned
+T635,2025-12-23,C33,Gina Stephens,UK,P58,Sports,2,317.27,Google Pay,Returned
+T636,2026-11-18,C6,Lisa Spencer,ZA,P29,Electronics,2,228.14,Debit Card,Completed
+T637,2026-01-16,C212,Debra Alvarez,ZA,P141,Sports,2,194.21,Debit Card,Returned
+T638,2026-02-09,C286,Lauren Wilson,ZA,P181,Sports,2,434.15,Google Pay,Returned
+T639,2026-04-20,C22,Christopher Griffith,FR,P190,Beauty & Personal Care,4,34.66,Apple Pay,Cancelled
+T640,2026-04-17,C188,Jeff Bruce,XYZ,P174,Beauty & Personal Care,5,495.26,Debit Card,Cancelled
+T641,2025-12-12,C175,Jonathon Nelson,ZA,P123,Clothing,5,440.57,Credit Card,Returned
+T642,2026-02-25,C20,Melissa Young,FR,P9,Sports,4,144.15,Credit Card,Cancelled
+T643,2026-05-18,C37,Kathryn Trevino,US,P113,Sports,3,168.05,Google Pay,Completed
+T644,2025-12-28,C13,Amanda Poole,US,P199,Sports,3,92.1,Apple Pay,Completed
+T645,2025-12-18,C155,Thomas Jennings,NG,P67,Beauty & Personal Care,3,187.37,Debit Card,Returned
+T646,2026-06-17,C233,Alicia Thompson,UK,P185,Clothing,3,12.02,Google Pay,Returned
+T647,2026-01-14,C87,Jennifer Russell,CA,P100,Sports,2,414.35,Debit Card,Returned
+T648,2025-12-29,C153,Tim Williams,KE,P48,Sports,4,12.2,Apple Pay,Returned
+T649,2026-06-21,C46,Nathaniel Navarro,US,P19,Clothing,1,55.68,Credit Card,Returned
+T650,2026-02-18,C23,Sharon Conner,NG,P17,Beauty & Personal Care,5,400.54,Debit Card,Cancelled
+T651,2026-03-05,C147,Kurt Sanders,CA,P34,Electronics,1,392.17,Google Pay,Returned
+T652,2026-04-03,C213,Devin Sanchez,US,P44,Beauty & Personal Care,3,336.71,Apple Pay,Completed
+T653,2026-02-16,C226,Arthur Stanley,US,P163,Pet Supplies,3,345.97,Debit Card,Completed
+T654,2026-04-24,C255,Nicholas Hickman,US,P62,Pet Supplies,4,196.99,Debit Card,Completed
+T655,2026-04-01,C81,Jake Sims,FR,P136,Clothing,5,191.56,Apple Pay,Cancelled
+T656,2026-04-13,C44,David Kelley,ZA,P99,Clothing,5,388.05,Credit Card,Cancelled
+T657,2026-09-03,C194,Craig Stewart,KE,P155,Clothing,5,168.42,Apple Pay,Returned
+T658,2026-07-05,C300,Jennifer Andrews,KE,P177,Beauty & Personal Care,1,49.45,Google Pay,Cancelled
+T659,2025-11-30,C174,James Smith,US,P25,Clothing,3,436.64,Google Pay,Returned
+T660,2025-12-05,C225,Julia Bentley PhD,ZA,P196,Sports,2,274.18,Google Pay,Cancelled
+T661,2026-04-18,C158,Chelsea Williams,ZA,P42,Beauty & Personal Care,3,390.98,Google Pay,Completed
+T662,2026-08-08,C171,Christian Hendricks,CA,P151,Pet Supplies,4,179.86,Google Pay,Cancelled
+T663,2026-10-09,C277,Colleen Nelson,CA,P124,Electronics,2,167.24,Apple Pay,Completed
+T664,2026-11-19,C231,Danielle Luna,UK,P115,Beauty & Personal Care,1,70.18,Credit Card,Completed
+T665,2026-01-08,C278,Erin Webb,US,P122,Electronics,3,480.72,Debit Card,Returned
+T666,2026-07-03,C237,Jessica Scott,US,P17,Clothing,4,173.21,Apple Pay,Cancelled
+T667,2026-10-08,C3,Rachel Wilson,KE,P31,Pet Supplies,2,325.09,Debit Card,Completed
+T668,2026-02-09,C106,Kristin Le,US,P50,Pet Supplies,5,101.86,Credit Card,Returned
+T669,2026-03-23,C244,Tina Williams,CA,P30,Electronics,3,167.66,Google Pay,Completed
+T670,2026-04-11,C67,Michelle Nguyen,CA,P12,Beauty & Personal Care,4,197.76,Apple Pay,Returned
+T671,2026-10-04,C56,Julie Morrison,UK,P123,Clothing,5,207.5,Debit Card,Returned
+T672,2026-04-21,C152,Robert Cobb,CA,P191,Pet Supplies,5,159.41,Debit Card,Completed
+T673,2026-07-30,C123,Kim Shah,FR,P189,Pet Supplies,5,48.36,Apple Pay,Returned
+T674,2026-02-18,C102,Phillip Warren,KE,P178,Sports,1,354.57,Google Pay,Cancelled
+T675,2026-01-19,C105,Michelle Rangel,FR,P147,Beauty & Personal Care,4,336.52,Credit Card,Completed
+T676,2026-12-23 10:07:12.572027,C146,Laura Dodson,ZA,P169,Clothing,3,189.16,Apple Pay,Cancelled
+T677,2026-03-18,C211,Allison Morgan,NG,P135,Beauty & Personal Care,2,427.72,Credit Card,Returned
+T678,2025-12-07,C20,Sara Turner,UK,P107,Pet Supplies,2,175.45,Google Pay,Cancelled
+T679,2026-10-19,C181,James Smith,UK,P140,Beauty & Personal Care,5,82.61,Apple Pay,Completed
+T680,2026-03-22,C222,Michelle Davis,ZA,P11,Electronics,4,427.56,Credit Card,Returned
+T681,2026-09-14,C128,Ashley Gregory,US,P27,Sports,3,112.99,Apple Pay,Cancelled
+T682,2026-12-23 10:07:12.567294,C151,Olivia Goodwin,KE,P152,Electronics,3,78.96,Google Pay,Completed
+T683,2025-12-06,C225,Douglas Paul,UK,P17,Clothing,3,324.83,Credit Card,Cancelled
+T684,2025-12-14,C199,Melanie Mejia,ZA,P143,Sports,3,471.24,Credit Card,Completed
+T685,2026-06-17,C215,Francisco Smith,NG,P47,Clothing,3,49.8,Apple Pay,Completed
+T686,2026-01-06,C175,Michael Snow,UK,P93,Beauty & Personal Care,5,37.37,Debit Card,Cancelled
+T687,2026-06-08,C253,Michael Russell,KE,P114,Sports,3,239.35,Credit Card,Completed
+T688,2026-02-08,C165,Alexander Reed,KE,P198,Beauty & Personal Care,4,303.39,Google Pay,Returned
+T689,2026-10-12,C278,John Barton,KE,P152,Pet Supplies,3,429.13,Apple Pay,Cancelled
+T690,2026-06-09,C161,Jennifer Jenkins,NG,P143,Electronics,5,154.46,Apple Pay,Returned
+T691,2026-09-25,C290,Jennifer Barnett,KE,P181,Sports,4,228.12,Google Pay,Cancelled
+T692,2026-06-26,C124,Joel Lopez,US,P125,Electronics,5,116.53,Debit Card,Returned
+T693,2026-07-03,C127,Kaitlyn Sellers,NG,P166,Clothing,5,197.2,Debit Card,Returned
+T694,2026-02-11,C132,William Calderon,FR,P91,Clothing,5,310.1,Credit Card,Completed
+T695,2026-11-02,C255,Patricia Christensen,FR,P172,Pet Supplies,2,229.37,Credit Card,Returned
+T696,2026-04-09,C193,Christina Curtis,NG,P101,Electronics,3,348.73,Google Pay,Completed
+T697,2026-09-02,C125,Kaitlin Brown,FR,P69,Electronics,5,278.51,Debit Card,Returned
+T698,2026-03-12,C230,Melissa Harris,CA,P155,Sports,3,409.51,Debit Card,Returned
+T699,2026-05-29,C244,Noah Cannon MD,NG,P182,Pet Supplies,4,407.39,Credit Card,Returned
+T700,2026-04-03,C97,Christina Henry,NG,P39,Sports,1,337.39,Apple Pay,Cancelled
+T701,2026-11-12,C64,Miguel Sanchez,US,P5,Clothing,3,391.89,Debit Card,Cancelled
+T702,2025-12-28,C87,Dana Adkins,NG,P107,Beauty & Personal Care,5,-63.22812040170381,Google Pay,Cancelled
+T703,2026-02-17,C241,Keith Duarte,CA,P180,Electronics,1,468.24,Google Pay,Cancelled
+T704,2026-05-23,C58,Lisa Garcia,US,P177,Pet Supplies,5,287.88,Apple Pay,Completed
+T705,2026-01-27,C25,Aimee Clark,US,P19,Beauty & Personal Care,1,33.0,Credit Card,Cancelled
+T706,2026-07-12,C46,Lance Gilbert,FR,P86,Electronics,3,160.14,Credit Card,Returned
+T707,2025-11-30,C221,Dustin Greene,NG,P177,Pet Supplies,2,24.25,Google Pay,Returned
+T708,2026-11-11,C183,Cory Armstrong,FR,P39,Clothing,3,63.38,Credit Card,Completed
+T709,2026-05-15,C175,Paul Scott,ZA,P39,Sports,5,145.79,Credit Card,Completed
+T710,2026-06-21,C97,Jared Smith,KE,P97,Sports,4,251.47,Google Pay,Returned
+T711,2026-11-21,C22,Patricia Edwards,ZA,P20,Pet Supplies,4,499.51,Debit Card,Returned
+T712,2025-12-10,C38,Travis Adams,UK,P174,Sports,3,168.8,Google Pay,Cancelled
+T713,2026-08-20,C235,Suzanne Delgado,US,P119,Pet Supplies,2,475.71,Apple Pay,Cancelled
+T714,2026-02-08,C161,Benjamin Miller,UK,P169,Electronics,1,360.31,Apple Pay,Returned
+T715,2026-08-28,C290,Douglas Torres,UK,P40,Beauty & Personal Care,5,145.18,Apple Pay,Returned
+T716,2026-03-08,C252,Anne Martinez,ZA,P65,Electronics,1,108.94,Apple Pay,Returned
+T717,2026-04-16,C75,Matthew Perry,US,P134,Sports,2,122.57,Google Pay,Completed
+T718,2026-02-08,C54,Frederick Baldwin,CA,P65,Sports,2,331.26,Credit Card,Completed
+T719,2026-03-05,C230,Joshua Perez,KE,P179,Electronics,2,44.01,Debit Card,Cancelled
+T720,2026-02-22,C66,Katrina Ingram,ZA,P81,Clothing,5,284.56,Apple Pay,Completed
+T721,2026-10-19,C47,Amanda Morales,US,P54,Sports,3,238.35,Credit Card,Returned
+T722,2026-05-08,C266,Ann Smith,KE,P48,Clothing,4,104.18,Credit Card,Returned
+T723,2026-04-24,C85,Taylor Smith,CA,P36,Electronics,2,449.01,Google Pay,Cancelled
+T724,2026-03-31,C105,Jacob Vaughn,US,P158,Beauty & Personal Care,2,33.52,Google Pay,Cancelled
+T725,2026-09-11,C209,Joseph Beard MD,ZA,P14,Clothing,2,58.61,Debit Card,Returned
+T726,2026-05-06,C157,Keith Smith,US,P7,Sports,4,241.42,Apple Pay,Returned
+T727,2026-09-15,C62,Elizabeth Mosley,ZA,P33,Clothing,4,93.21,Debit Card,Completed
+T728,2026-06-02,C4,James Simon,UK,P95,Clothing,4,30.38,Credit Card,Completed
+T729,2026-07-23,C24,Theresa Blevins,NG,P40,Pet Supplies,4,489.7,Credit Card,Returned
+T730,2026-04-08,C206,Mario White,UK,P161,Clothing,3,495.22,Credit Card,Completed
+T731,2026-02-28,C23,Nathaniel Strong,NG,P150,Pet Supplies,4,416.02,Debit Card,Completed
+T732,2026-09-28,C52,Tiffany Mitchell MD,ZA,P115,Pet Supplies,1,272.14,Google Pay,Returned
+T733,2026-07-07,,Craig Mueller,FR,P105,Clothing,5,297.68,Credit Card,Returned
+T734,2026-08-20,C115,Donald Lopez,CA,P70,Pet Supplies,2,106.95,Credit Card,Completed
+T735,2025-11-30,C247,Dawn Hayes,KE,P18,Electronics,3,178.75,Debit Card,Cancelled
+T736,2026-10-17,C240,Anthony Dominguez,US,P169,Sports,5,52.17,Apple Pay,Returned
+T737,2026-02-22,C8,Trevor Carter,UK,P128,Electronics,1,307.15,Debit Card,Returned
+T738,2026-09-28,C189,Isabella Smith,NG,P92,Pet Supplies,4,477.2,Google Pay,Completed
+T739,2025-12-11,C270,Caitlin Perkins,ZA,P56,Clothing,3,203.51,Debit Card,Returned
+T740,2026-04-09,C298,Madison Williams,US,P58,Beauty & Personal Care,4,342.0,Credit Card,Returned
+T741,2026-03-25,C3,Stephanie Shelton,UK,P121,Clothing,2,10.7,Apple Pay,Completed
+T742,2026-07-18,C288,Sean Nelson,FR,P190,Pet Supplies,2,350.51,Google Pay,Cancelled
+T743,2026-07-30,C35,Danny Charles,FR,P16,Sports,4,93.26,Credit Card,Returned
+T744,2026-04-10,C255,Don Lee,KE,P5,Electronics,1,321.34,Apple Pay,Completed
+T745,2026-03-24,C250,Wyatt Ford,ZA,P168,Sports,4,41.91,Google Pay,Completed
+T746,2026-05-27,C253,Mark Pruitt,UK,P117,Beauty & Personal Care,2,247.4,Credit Card,Cancelled
+T747,2026-10-06,C199,Matthew Esparza,CA,P74,Clothing,5,253.07,Credit Card,Returned
+T748,2026-04-18,C107,John Smith,ZA,P157,Electronics,3,471.5,Google Pay,Returned
+T749,2026-03-15,C198,Casey Smith,CA,P115,Electronics,2,91.66,Credit Card,Cancelled
+T750,2026-11-03,C238,Donald Jones,UK,P143,Beauty & Personal Care,2,264.32,Google Pay,Cancelled
+T751,2026-01-05,C195,Michael Graham,FR,P4,Clothing,3,470.14,Apple Pay,Cancelled
+T752,2026-11-19,C43,Maria Becker,ZA,P24,Sports,4,153.08,Apple Pay,Completed
+T753,2026-09-23,C55,Robert Vaughn,NG,P162,Beauty & Personal Care,1,123.96,Apple Pay,Cancelled
+T754,2026-03-12,C12,Mark Barker,US,P156,Beauty & Personal Care,1,489.86,Google Pay,Returned
+T755,2025-11-29,C175,Patricia Montgomery,NG,P15,Pet Supplies,1,335.36,Apple Pay,Cancelled
+T756,2026-07-21,C70,Charles Keller,US,P25,Pet Supplies,4,378.47,Google Pay,Completed
+T757,2026-05-03,C266,Jacob Brown,US,P198,Electronics,1,376.57,Debit Card,Cancelled
+T758,2026-08-11,C169,Gabrielle Jackson,CA,P174,Electronics,4,244.5,Debit Card,Completed
+T759,2026-07-25,C250,Emily Wright,FR,P114,Sports,2,485.66,Google Pay,Returned
+T760,2026-03-03,C28,Lisa Baldwin,ZA,P70,Electronics,2,39.41,Google Pay,Completed
+T761,2026-04-11,C5,Laura Cox DDS,ZA,P41,Sports,2,268.52,Apple Pay,Cancelled
+T762,2026-03-15,C181,Rodney Thompson,UK,P180,Clothing,2,109.89,Apple Pay,Completed
+T763,2026-07-24,C16,Tammy Barber,FR,P191,Electronics,2,103.76,Apple Pay,Returned
+T764,2026-11-06,C31,Cheryl Blair,UK,P171,Beauty & Personal Care,4,216.61,Debit Card,Completed
+T765,2026-02-03,C110,Lisa Villegas,NG,P52,Sports,2,454.22,Credit Card,Returned
+T766,2026-11-08,C108,Frederick Berger,KE,P165,Pet Supplies,3,272.85,Apple Pay,Completed
+T767,2026-01-08,C179,Christina Romero,CA,P120,Clothing,4,433.96,Apple Pay,Returned
+T768,2026-03-17,C48,Robert Clark,US,P160,Clothing,5,180.19,Apple Pay,Cancelled
+T769,2026-10-28,C265,Robert Davis,FR,P136,Electronics,5,390.84,Google Pay,Returned
+T770,2026-02-02,C86,Teresa Walton,FR,P44,Electronics,4,193.99,Debit Card,Returned
+T771,2026-09-05,C249,James Hawkins,UK,P179,Beauty & Personal Care,4,86.07,Credit Card,Completed
+T772,2026-06-02,,Kyle Reeves,ZA,P101,Electronics,4,484.18,Credit Card,Returned
+T773,2026-05-30,C126,Patricia Roberts,US,P18,Beauty & Personal Care,1,364.82,Debit Card,Completed
+T774,2026-10-08,C30,Angelica May,US,P53,Pet Supplies,1,53.56,Google Pay,Returned
+T775,2026-08-28,C129,Angela Gordon,UK,P171,Sports,3,49.49,Apple Pay,Completed
+T776,2026-04-20,C203,Kristie Proctor,CA,P124,Electronics,3,355.42,Credit Card,Returned
+T777,2026-02-22,C203,Christine Anderson,KE,P159,Clothing,5,282.93,Debit Card,Cancelled
+T778,2026-05-04,C38,Stephen Waters,CA,P75,Beauty & Personal Care,3,275.27,Debit Card,Cancelled
+T779,2026-07-03,C285,Jason Morse,FR,P122,Sports,3,38.73,Debit Card,Returned
+T780,2026-01-27,C251,Katherine Wilson,US,P74,Pet Supplies,3,85.8,Google Pay,Returned
+T781,2026-08-02,C232,Betty Osborne,KE,P20,Pet Supplies,2,497.53,Credit Card,Returned
+T782,2026-02-10,C215,Denise Lowe,NG,P94,Clothing,2,351.1,Google Pay,Returned
+T783,2026-05-06,C132,Brenda Murphy,KE,P114,Pet Supplies,2,133.97,Apple Pay,Returned
+T784,2026-07-12,C70,Phillip Arnold,NG,P50,Beauty & Personal Care,4,-5.391384143342245,Debit Card,Completed
+T785,2026-09-23,C45,Michael Wilson,US,P107,Electronics,1,454.51,Apple Pay,Completed
+T786,2026-06-27,C115,Corey Jennings,FR,P177,Pet Supplies,3,271.37,Apple Pay,Returned
+T787,2026-05-17,C142,Laurie Escobar,CA,P109,Pet Supplies,5,388.91,Apple Pay,Completed
+T788,2026-05-31,C79,Scott Morrow,ZA,P49,Clothing,3,112.86,Credit Card,Completed
+T789,2026-08-25,C212,Nicholas Gomez,UK,P147,Clothing,1,124.31,Google Pay,Completed
+T790,2026-07-06,C277,Austin Gardner,ZA,P130,Clothing,1,242.12,Apple Pay,Cancelled
+T791,2026-04-09,C77,Luke Mclaughlin,CA,P55,Clothing,4,299.91,Google Pay,Returned
+T792,2026-06-03,C12,Isabel Davis,CA,P85,Sports,2,271.48,Apple Pay,Returned
+T793,2026-06-10,C248,Frank Chavez,US,P123,Pet Supplies,3,240.83,Apple Pay,Cancelled
+T794,2026-02-10,C158,Tracie Martinez DVM,FR,P159,Clothing,3,243.21,Google Pay,Returned
+T795,2026-06-02,C123,Samuel Cooper,UK,P64,Pet Supplies,5,379.75,Credit Card,Completed
+T796,2026-05-16,C163,Steven Barnes,ZA,P31,Electronics,5,285.79,Credit Card,Returned
+T797,2026-02-12,C105,John Osborne,UK,P162,Beauty & Personal Care,1,218.51,Apple Pay,Returned
+T798,2026-01-21,C29,Troy Reed,XYZ,P165,Pet Supplies,5,12.85,Google Pay,Cancelled
+T799,2026-07-21,C7,Nicole Arellano,US,P65,Beauty & Personal Care,1,116.1,Google Pay,Cancelled
+T800,2026-09-27,C226,Charles Jones,NG,P183,Sports,5,61.19,Apple Pay,Cancelled
+T801,2026-03-18,C8,Brandy Thompson,CA,P79,Pet Supplies,5,499.91,Debit Card,Returned
+T802,2026-10-15,C31,Mitchell Tanner,CA,P143,Electronics,4,57.57,Google Pay,Cancelled
+T803,2026-11-09,C155,Angela Shaffer,NG,P115,Pet Supplies,4,352.08,Apple Pay,Returned
+T804,2026-11-21,C196,Timothy Rollins,KE,P184,Clothing,4,329.34,Apple Pay,Returned
+T805,2026-03-29,C1,Sean Maldonado,US,P21,Clothing,4,209.84,Google Pay,Cancelled
+T806,2026-11-09,C15,Crystal Hernandez,CA,P188,Beauty & Personal Care,1,435.51,Google Pay,Returned
+T807,2026-10-08,,Crystal Rodriguez,KE,P151,Clothing,-2,26.85,Apple Pay,Cancelled
+T808,2026-07-29,C56,Matthew Hester,KE,P87,Beauty & Personal Care,1,388.37,Google Pay,Completed
+T809,2026-03-21,C44,Kathryn Morgan,FR,P112,Electronics,4,226.16,Google Pay,Returned
+T810,2026-08-03,C176,Nicolas Jones,ZA,P8,Pet Supplies,2,222.33,Credit Card,Returned
+T811,2026-05-25,C108,Lynn Ward,ZA,P15,Clothing,1,422.88,Google Pay,Returned
+T812,2026-01-05,C12,Justin Hess,FR,P136,Pet Supplies,2,279.09,Apple Pay,Completed
+T813,2026-11-01,C12,William Kelley DVM,KE,P75,Electronics,1,87.17,Credit Card,Returned
+T814,2026-05-23,C264,John Johnston,NG,P30,Beauty & Personal Care,1,42.9,Credit Card,Completed
+T815,2025-12-30,C84,Susan Lloyd,NG,P129,Electronics,4,85.9,Apple Pay,Cancelled
+T816,2026-05-19,C190,Mary Keller,UK,P158,Pet Supplies,2,478.2,Debit Card,Cancelled
+T817,2025-12-02,C145,Jessica Young,CA,P66,Beauty & Personal Care,4,73.14,Apple Pay,Cancelled
+T818,2026-09-10,C274,John Torres,KE,P123,Electronics,5,454.9,Credit Card,Completed
+T819,2026-09-08,C207,Nicholas Martinez,CA,P161,Pet Supplies,3,287.81,Debit Card,Returned
+T820,2026-07-08,C32,Bruce Aguilar,FR,P91,Sports,5,345.65,Apple Pay,Completed
+T821,2026-06-25,C287,Karen Duncan,US,P164,Pet Supplies,2,95.56,Apple Pay,Completed
+T822,2025-12-18,C252,Jennifer Reed,UK,P132,Electronics,2,344.77,Apple Pay,Completed
+T823,2026-04-11,C63,Michael Allen,CA,P47,Sports,4,181.94,Apple Pay,Cancelled
+T824,2026-01-17,C82,Nathan Harrison,UK,P72,Pet Supplies,1,178.96,Credit Card,Cancelled
+T825,2026-03-11,C150,Crystal Bryant,FR,P140,Beauty & Personal Care,2,44.49,Apple Pay,Cancelled
+T826,2026-01-01,C155,Justin Chavez,ZA,P121,Electronics,2,83.95,Credit Card,Returned
+T827,2026-09-22,C155,Robert Stephens,UK,P141,Clothing,3,305.48,Google Pay,Returned
+T828,2026-05-21,C135,Bradley Larson,US,P46,Clothing,2,214.44,Credit Card,Returned
+T829,2026-07-21,C216,Angela Atkinson MD,FR,P176,Beauty & Personal Care,4,364.22,Google Pay,Completed
+T830,2026-06-14,C30,Matthew Wilson,CA,P19,Sports,3,356.17,Credit Card,Cancelled
+T831,2026-08-03,C291,Pamela Warren,UK,P33,Sports,5,296.61,Debit Card,Completed
+T832,2026-06-25,C88,Chelsey Allen,FR,P72,Sports,2,443.88,Debit Card,Completed
+T833,2025-12-21,,Joseph Peters,ZA,P167,Beauty & Personal Care,3,231.26,Credit Card,Cancelled
+T834,2026-09-17,C19,Jonathan Fitzgerald,ZA,P170,Clothing,4,35.91,Apple Pay,Completed
+T835,2026-08-01,C43,Jennifer Davis,US,P35,Clothing,3,320.18,Debit Card,Returned
+T836,2026-05-23,C256,Bradley Bell,FR,P72,Electronics,4,82.16,Google Pay,Completed
+T837,2026-02-10,C294,Ronald Hutchinson,CA,P151,Pet Supplies,2,77.63,Google Pay,Returned
+T1,2026-04-21,C43,Wayne Mcbride,NG,P131,Beauty & Personal Care,3,108.87,Debit Card,Returned
+T839,2026-09-11,C173,Craig Baker,ZA,P14,Pet Supplies,1,465.11,Debit Card,Completed
+T840,2026-01-31,C174,Holly Hawkins,FR,P157,Clothing,5,168.92,Credit Card,Cancelled
+T841,2026-06-22,,Benjamin Garza,FR,P85,Electronics,2,266.51,Google Pay,Returned
+T842,2026-11-06,C207,Bonnie Palmer MD,KE,P43,Clothing,1,185.97,Apple Pay,Completed
+T843,2026-05-27,C186,Shane English,NG,P28,Electronics,3,27.84,Debit Card,Returned
+T844,2026-04-16,C177,Samantha Kirby,US,P34,Pet Supplies,3,267.32,Debit Card,Completed
+T845,2026-11-04,C262,Jason Morrison,UK,P66,Pet Supplies,5,59.98,Credit Card,Returned
+T846,2026-09-20,C25,Alexis Ferguson,UK,P24,Clothing,2,123.44,Apple Pay,Returned
+T847,2026-04-24,C52,Derrick Hall,CA,P60,Sports,5,307.8,Credit Card,Cancelled
+T848,2026-03-20,C78,Cynthia Campbell,UK,P16,Electronics,5,108.85,Credit Card,Completed
+T849,2026-05-11,C177,Gregory Compton,US,P146,Beauty & Personal Care,2,274.22,Apple Pay,Completed
+T850,2026-09-28,C95,Haley Hudson,NG,P124,Clothing,5,73.85,Credit Card,Cancelled
+T851,2026-05-29,C183,Logan Zuniga,CA,P80,Sports,3,356.11,Debit Card,Returned
+T852,2026-06-28,C276,Logan Lee,US,P19,Sports,3,386.97,Debit Card,Returned
+T853,2026-07-30,C67,Wesley Williams,CA,P28,Pet Supplies,5,365.83,Debit Card,Completed
+T854,2026-03-06,C20,Elizabeth Lawrence,FR,P137,Sports,1,314.04,Credit Card,Completed
+T855,2026-11-21,C35,Kurt Wood,US,P160,Clothing,3,83.28,Debit Card,Returned
+T856,2026-09-27,C88,Michelle Roman,NG,P153,Sports,4,241.11,Apple Pay,Returned
+T857,2026-07-28,C133,Kenneth Lee,ZA,P87,Beauty & Personal Care,1,498.66,Credit Card,Cancelled
+T858,2026-09-23,C10,Elizabeth Shields,KE,P125,Electronics,3,29.52,Google Pay,Returned
+T859,2026-01-17,C51,Monica Rivera,FR,P21,Pet Supplies,4,50.36,Google Pay,Completed
+T860,2026-06-09,C18,Nicholas Aguirre,CA,P101,Beauty & Personal Care,3,113.96,Credit Card,Cancelled
+T861,2026-09-07,C251,Matthew Williams,NG,P145,Sports,4,480.2,Credit Card,Returned
+T862,2026-02-08,C112,Michael Moore,US,P96,Pet Supplies,4,480.16,Debit Card,Returned
+T863,2026-03-15,C227,Christopher Aguilar,KE,P34,Electronics,2,11.44,Credit Card,Completed
+T864,2026-07-27,C61,James Harvey,FR,P158,Clothing,3,33.8,Apple Pay,Returned
+T865,2026-10-15,C39,Amy Monroe,FR,P190,Electronics,3,70.8,Debit Card,Completed
+T866,2026-08-31,C299,George Smith,KE,P11,Electronics,3,306.47,Google Pay,Returned
+T867,2026-10-29,C98,Dean Brooks,FR,P137,Clothing,4,63.65,Credit Card,Completed
+T868,2026-04-12,C210,Benjamin Kelly,UK,P122,Electronics,1,454.59,Google Pay,Returned
+T869,2025-12-01,C88,Mr. Justin Craig MD,UK,P95,Beauty & Personal Care,5,216.99,Debit Card,Completed
+T870,2026-02-21,C105,Derrick Price,NG,P177,Clothing,5,205.26,Credit Card,Completed
+T871,2026-04-20,C137,Calvin Bailey,US,P111,Pet Supplies,-4,153.78,Credit Card,Returned
+T872,2026-08-17,C230,Anthony Lee,CA,P49,Pet Supplies,1,246.72,Debit Card,Returned
+T873,2026-11-07,C63,Erika Weaver,CA,P135,Electronics,1,367.6,Google Pay,Cancelled
+T874,2026-11-01,C142,Robert Hester,CA,P94,Electronics,1,327.58,Apple Pay,Returned
+T875,2026-03-08,C251,Barbara Smith,ZA,P84,Pet Supplies,1,325.3,Apple Pay,Cancelled
+T876,2026-08-01,C137,William Taylor,US,P44,Electronics,3,176.2,Google Pay,Cancelled
+T877,2026-09-24,C215,Diamond Burgess,CA,P191,Beauty & Personal Care,4,128.89,Debit Card,Cancelled
+T878,2025-11-22,C57,Nicholas Miller,US,P117,Pet Supplies,1,79.66,Credit Card,Returned
+T879,2026-08-19,C52,Rachel Velazquez,ZA,P119,Beauty & Personal Care,2,21.24,Google Pay,Cancelled
+T880,2026-01-20,C29,Ronald Dougherty,UK,P46,Clothing,4,237.06,Credit Card,Cancelled
+T881,2026-04-08,C240,Joshua Miller,KE,P29,Electronics,4,50.64,Apple Pay,Cancelled
+T882,2025-11-30,C79,Kevin Chen,UK,P75,Sports,1,29.22,Credit Card,Cancelled
+T883,2026-04-02,C13,James Ford,US,P176,Beauty & Personal Care,5,70.03,Apple Pay,Cancelled
+T884,2026-07-29,C277,Jeremy Mack,ZA,P79,Electronics,5,361.13,Debit Card,Cancelled
+T885,2026-05-04,C274,Marie Poole,CA,P134,Electronics,5,481.28,Credit Card,Returned
+T886,2026-03-19,C75,Monica Allen,US,P142,Clothing,4,272.0,Debit Card,Cancelled
+T887,2026-01-04,C266,Larry Sawyer,KE,P84,Beauty & Personal Care,5,247.43,Credit Card,Cancelled
+T888,2026-12-23 10:07:12.571899,C269,Zachary Peters MD,CA,P74,Clothing,2,98.85,Apple Pay,Returned
+T889,2026-07-19,C1,Phillip Diaz,FR,P88,Electronics,4,125.61,Credit Card,Cancelled
+T890,2025-12-27,C21,Mrs. Amy Scott,CA,P40,Pet Supplies,1,74.88,Apple Pay,Cancelled
+T891,2026-06-06,C140,Michelle Boyer,ZA,P149,Electronics,2,353.93,Credit Card,Returned
+T892,2025-12-08,C127,Cameron Peterson,UK,P146,Clothing,2,137.08,Debit Card,Returned
+T893,2026-02-19,C266,Matthew Ball,CA,P15,Sports,5,215.73,Credit Card,Cancelled
+T894,2026-03-04,C34,Rebecca Contreras,CA,P142,Electronics,3,373.27,Debit Card,Returned
+T895,2026-01-14,C210,Karen Guerrero,ZA,P131,Pet Supplies,3,340.61,Apple Pay,Returned
+T896,2026-02-23,C284,Julie Lawrence,UK,P65,Clothing,2,311.1,Credit Card,Cancelled
+T897,2026-03-19,C132,Jessica Garrett,US,P63,Pet Supplies,1,373.3,Google Pay,Returned
+T898,2026-04-04,C181,Victoria Smith DDS,ZA,P35,Pet Supplies,-5,499.73,Apple Pay,Cancelled
+T899,2025-12-20,,Samantha Bush,UK,P90,Pet Supplies,3,220.52,Google Pay,Completed
+T900,2026-04-11,C229,Sheila Wright,UK,P114,Beauty & Personal Care,4,47.83,Apple Pay,Cancelled
+T901,2026-10-06,C276,Christopher Diaz,FR,P17,Clothing,5,321.18,Google Pay,Completed
+T902,2026-09-21,C208,Martha Sharp,UK,P176,Pet Supplies,3,359.59,Google Pay,Returned
+T903,2026-09-16,C59,Beverly Johnston,ZA,P152,Beauty & Personal Care,5,371.64,Credit Card,Returned
+T904,2026-05-03,C152,Matthew Jones,ZA,P183,Clothing,1,371.77,Debit Card,Completed
+T905,2026-07-10,C117,James Sparks,KE,P15,Clothing,4,280.1,Credit Card,Returned
+T906,2026-02-21,C23,Michael Charles,US,P96,Clothing,5,468.49,Credit Card,Returned
+T907,2026-10-05,C114,Dawn Watson,NG,P3,Clothing,4,337.97,Apple Pay,Cancelled
+T908,2026-09-30,C123,Jeremy Pierce,UK,P65,Electronics,1,234.52,Credit Card,Returned
+T909,2026-05-27,C208,Andrew Mercer,ZA,P156,Clothing,5,278.17,Apple Pay,Cancelled
+T910,2026-02-25,C27,Patricia Simon,US,P84,Beauty & Personal Care,4,142.95,Apple Pay,Completed
+T911,2026-06-10,C3,Jeremy Lopez,ZA,P39,Electronics,5,360.52,Credit Card,Completed
+T912,2026-01-05,C114,Jennifer Williams,US,P115,Sports,2,34.88,Google Pay,Completed
+T913,2026-08-23,C285,Regina Bush,FR,P9,Sports,1,443.93,Google Pay,Cancelled
+T914,2026-03-30,C242,Dr. Timothy Ball,ZA,P153,Pet Supplies,4,479.71,Credit Card,Cancelled
+T915,2025-11-22,C20,Emily Wells,FR,P44,Pet Supplies,5,449.68,Google Pay,Returned
+T916,2026-03-21,C209,John Choi,US,P124,Beauty & Personal Care,2,464.06,Credit Card,Returned
+T917,2025-12-15,C166,Matthew Howe,US,P192,Sports,3,25.82,Apple Pay,Completed
+T918,2025-12-02,C149,Richard Rivera,UK,P58,Sports,1,298.08,Google Pay,Cancelled
+T919,2026-10-27,C1,Jessica Moore,NG,P93,Sports,4,328.8,Credit Card,Completed
+T920,2026-11-12,C119,Brenda Welch,ZA,P178,Beauty & Personal Care,3,307.18,Credit Card,Returned
+T921,2025-11-27,C10,Robert Hurley,NG,P25,Beauty & Personal Care,5,88.28,Credit Card,Completed
+T922,2026-05-14,C177,Kyle Escobar,KE,P34,Pet Supplies,5,354.63,Credit Card,Completed
+T923,2026-05-09,C194,Joanna Sutton,FR,P86,Sports,2,187.0,Google Pay,Cancelled
+T924,2026-08-04,C161,Robert Zavala,CA,P67,Beauty & Personal Care,4,188.76,Credit Card,Cancelled
+T925,2026-03-07,C44,Raymond Dillon,NG,P21,Beauty & Personal Care,5,426.2,Credit Card,Returned
+T926,2026-04-22,C121,Briana Stokes,FR,P195,Clothing,5,213.46,Debit Card,Completed
+T927,2026-11-20,C118,Chad Robinson,UK,P99,Beauty & Personal Care,4,208.24,Debit Card,Completed
+T928,2026-01-04,C52,Patrick Navarro,US,P115,Clothing,3,414.97,Credit Card,Returned
+T929,2026-08-23,C93,Troy Jordan Jr.,NG,P77,Sports,3,230.25,Credit Card,Completed
+T930,2026-09-20,C30,Lawrence Lee,FR,P105,Pet Supplies,2,439.98,Apple Pay,Returned
+T931,2026-08-28,C97,Juan Walker,UK,P101,Beauty & Personal Care,2,119.28,Google Pay,Cancelled
+T932,2026-06-20,C49,Kim West,KE,P44,Sports,2,42.35,Credit Card,Returned
+T933,2026-10-08,C236,Mr. Tyler Underwood,US,P62,Beauty & Personal Care,3,216.03,Apple Pay,Cancelled
+T934,2026-02-20,C35,Karen Holland,ZA,P154,Pet Supplies,5,434.16,Credit Card,Returned
+T935,2026-10-25,C35,Veronica Goodman,NG,P72,Clothing,5,119.62,Debit Card,Returned
+T936,2026-02-05,C17,Kristen Mathis,CA,P34,Clothing,2,166.49,Debit Card,Completed
+T937,2026-02-18,C130,Anne Shelton,UK,P110,Sports,5,248.24,Debit Card,Returned
+T938,2026-10-29,C297,John Andrews,CA,P194,Sports,5,367.94,Apple Pay,Returned
+T939,2026-10-08,C226,Holly Tran,ZA,P160,Beauty & Personal Care,3,155.18,Apple Pay,Returned
+T1,2026-05-17,C204,Jennifer Gray,ZA,P147,Sports,5,195.99,Google Pay,Completed
+T941,2026-07-29,C244,Kristin Duffy,US,P153,Pet Supplies,3,22.2,Google Pay,Completed
+T942,2026-04-01,C6,Christopher Higgins,US,P52,Pet Supplies,2,62.97,Apple Pay,Cancelled
+T943,2025-12-23,C177,Jasmine Edwards,KE,P45,Electronics,2,12.17,Credit Card,Cancelled
+T944,2026-09-24,C286,Jeffrey Tran,ZA,P142,Pet Supplies,1,39.86,Debit Card,Returned
+T945,2026-11-06,C198,Janet Weaver,NG,P93,Beauty & Personal Care,5,139.1,Credit Card,Returned
+T946,2026-02-19,C251,Ashley Griffin,CA,P32,Beauty & Personal Care,3,301.77,Google Pay,Completed
+T947,2026-10-17,C242,April Reed,CA,P96,Sports,4,307.0,Google Pay,Cancelled
+T948,2026-10-15,C113,Ronald Bryant,KE,P198,Electronics,1,336.76,Debit Card,Completed
+T949,2026-11-05,C182,Christopher Baxter,UK,P65,Pet Supplies,5,257.24,Apple Pay,Completed
+T950,2026-12-23 10:07:12.560099,C232,Isaac Lewis,ZA,P87,Beauty & Personal Care,2,129.84,Credit Card,Completed
+T951,2026-02-05,C210,Gerald Mora,KE,P45,Clothing,4,346.44,Debit Card,Completed
+T1,2026-03-14,C176,Amanda Calderon,US,P3,Pet Supplies,5,86.61,Google Pay,Completed
+T953,2026-04-05,C277,Sean Davis,UK,P100,Beauty & Personal Care,2,136.65,Apple Pay,Cancelled
+T954,2026-01-07,C111,Zachary Ruiz,XYZ,P133,Clothing,3,59.79,Credit Card,Returned
+T955,2026-05-07,C126,Kevin Mendez,NG,P124,Pet Supplies,3,159.79,Credit Card,Completed
+T956,2025-12-20,C167,Kimberly Gould,US,P21,Clothing,2,466.69,Google Pay,Completed
+T957,2026-10-29,C268,Troy Kelly,KE,P102,Beauty & Personal Care,4,208.32,Debit Card,Returned
+T958,2026-10-11,C190,Daniel Larson,FR,P199,Sports,1,305.88,Credit Card,Completed
+T959,2026-04-28,C132,Shawn Ramirez,NG,P45,Pet Supplies,2,92.51,Google Pay,Completed
+T960,2025-12-15,C193,Brandon Edwards,UK,P177,Pet Supplies,5,293.51,Credit Card,Cancelled
+T961,2026-03-05,C259,Laura Robertson,NG,P120,Sports,2,36.87,Apple Pay,Returned
+T962,2026-03-01,C213,Terry Wang,ZA,P86,Pet Supplies,2,298.9,Credit Card,Returned
+T963,2026-05-13,C57,Bryan Doyle,US,P199,Electronics,3,58.37,Apple Pay,Completed
+T964,2026-03-12,C148,Christine Richards,ZA,P80,Electronics,5,465.81,Credit Card,Cancelled
+T965,2026-08-04,C8,Sonya Edwards,KE,P152,Pet Supplies,1,182.73,Debit Card,Completed
+T966,2026-01-21,C190,Daniel Molina,NG,P81,Pet Supplies,3,437.33,Google Pay,Returned
+T967,2026-04-12,C283,Todd Young,CA,P176,Pet Supplies,-1,87.02,Credit Card,Completed
+T968,2026-06-04,C263,Gregory Figueroa,CA,P52,Beauty & Personal Care,4,22.73,Google Pay,Completed
+T969,2026-11-13,C276,Sara Eaton,KE,P154,Sports,5,73.5,Credit Card,Cancelled
+T970,2026-06-01,C198,Sarah Adams,US,P100,Clothing,3,256.0,Google Pay,Returned
+T971,2025-12-07,C280,John Johnson,KE,P148,Electronics,2,358.66,Apple Pay,Completed
+T972,2026-08-20,C17,Susan Williams,ZA,P4,Beauty & Personal Care,2,365.9,Debit Card,Completed
+T973,2026-03-22,C29,Jeremy Flores,KE,P188,Beauty & Personal Care,5,155.87,Apple Pay,Completed
+T974,2026-10-25,C271,Rachel Lane,KE,P92,Pet Supplies,1,415.45,Apple Pay,Completed
+T975,2026-11-08,C273,Timothy Martin,ZA,P157,Pet Supplies,1,297.79,Google Pay,Completed
+T976,2026-01-09,C97,Beverly Hopkins,UK,P60,Electronics,1,107.49,Credit Card,Cancelled
+T977,2026-06-23,C106,Sheila James,FR,P161,Beauty & Personal Care,2,11.33,Credit Card,Cancelled
+T978,2026-10-16,C52,Pamela Garrett,KE,P169,Clothing,4,175.24,Apple Pay,Completed
+T979,2026-05-10,C177,Anthony Cunningham,US,P138,Clothing,4,134.45,Debit Card,Completed
+T980,2026-08-17,C171,Charles Patel,NG,P102,Sports,1,16.41,Credit Card,Completed
+T981,2026-06-13,C125,Thomas Rios,UK,P143,Electronics,1,57.78,Debit Card,Cancelled
+T982,2026-01-26,C212,Deborah Robinson,NG,P189,Sports,4,398.21,Debit Card,Completed
+T983,2026-07-17,C217,Riley Hickman,ZA,P92,Pet Supplies,2,258.56,Credit Card,Completed
+T984,2026-05-09,C107,Anthony Johnson,KE,P75,Sports,4,212.25,Debit Card,Cancelled
+T985,2026-10-23,C98,Andrea Cox,UK,P111,Pet Supplies,1,185.26,Google Pay,Cancelled
+T986,2026-09-06,C113,Julie Parker,KE,P148,Sports,3,263.4,Google Pay,Returned
+T987,2026-12-23 10:07:12.570710,C98,Carol Holloway,FR,P120,Electronics,4,361.22,Apple Pay,Completed
+T988,2026-06-29,C49,John Bowman,NG,P150,Beauty & Personal Care,1,207.6,Google Pay,Returned
+T989,2026-04-25,C222,Dustin Poole,US,P5,Electronics,4,203.98,Credit Card,Cancelled
+T990,2026-05-09,C157,Robert Gonzalez,FR,P134,Electronics,4,414.46,Google Pay,Returned
+T991,2026-06-15,C166,Marie Reid,UK,P163,Sports,3,108.71,Apple Pay,Cancelled
+T992,2026-07-21,C13,Kelly Hampton,ZA,P22,Electronics,5,54.12,Apple Pay,Cancelled
+T993,2026-07-14,C181,Jennifer Walker,US,P3,Electronics,1,416.69,Credit Card,Completed
+T994,2026-10-30,C130,Michelle Butler,KE,P41,Clothing,3,60.95,Credit Card,Cancelled
+T995,2026-07-31,C73,Mary Frey,KE,P179,Sports,1,238.7,Google Pay,Cancelled
+T996,2026-02-01,C188,Melvin Cooper,FR,P100,Pet Supplies,3,437.66,Apple Pay,Completed
+T997,2026-10-30,C277,Marcus Cordova,US,P153,Pet Supplies,2,491.77,Apple Pay,Completed
+T998,2026-09-11,C226,Cheryl King,KE,P95,Beauty & Personal Care,-4,332.16,Apple Pay,Completed
+T999,2026-09-05,C33,James Middleton,FR,P142,Beauty & Personal Care,3,370.66,Debit Card,Returned
+T1000,2026-03-08,C69,Natasha Bell,CA,P160,Electronics,4,116.16,Debit Card,Cancelled
